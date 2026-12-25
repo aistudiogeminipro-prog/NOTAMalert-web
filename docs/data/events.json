@@ -1,5 +1,92 @@
 {
-  "generated_at": "2026-12-25T09:45:00Z",
-  "event_count": 0,
-  "events": []
+  "generated_at": "2026-12-25T15:40:02Z",
+  "event_count": 1,
+  "events": [
+    {
+      "event_id": "EVT-20261226-CB3135",
+      "inferred_type": "CONFIRMED_SPACE_LAUNCH",
+      "inferred_type_label": "🚀 已關聯公開航太發射任務",
+      "confidence": "high",
+      "window_start_utc": "2026-12-26T11:30:00Z",
+      "window_end_utc": "2026-12-26T16:10:00Z",
+      "notam_ids": [
+        "A6713/26",
+        "A6714/26",
+        "A6715/26",
+        "A6716/26",
+        "A6717/26"
+      ],
+      "feature_ids": [
+        "ZLHW_A6713/26",
+        "ZLHW_A6714/26",
+        "ZLHW_A6715/26",
+        "ZLHW_A6716/26",
+        "ZLHW_A6717/26"
+      ],
+      "notam_count": 5,
+      "airways_affected": [
+        "B215",
+        "B330",
+        "W112"
+      ],
+      "firs_affected": [
+        "ZLHW"
+      ],
+      "candidate_launch_site": {
+        "id": "jiuquan",
+        "name": "Jiuquan Satellite Launch Center",
+        "name_zh": "酒泉衛星發射中心",
+        "lon": 100.2983,
+        "lat": 40.9606,
+        "type": "spaceport"
+      },
+      "inferred_azimuth_deg": 131.4,
+      "azimuth_spread_deg": 15.8,
+      "matched_launch": {
+        "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+        "name": "Long March 4B | Unknown Payload",
+        "bucket": "upcoming",
+        "net": "2026-12-26T11:40:00Z",
+        "window_start": "2026-12-26T11:32:00Z",
+        "window_end": "2026-12-26T11:54:00Z",
+        "status": "Go",
+        "provider": "China Aerospace Science and Technology Corporation",
+        "rocket": "Long March 4B",
+        "pad_name": "Launch Area 94 (SLS-2 / 603)",
+        "location_name": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "country_code": "CHN",
+        "lat": 40.96048,
+        "lon": 100.29806,
+        "orbit": "N/A",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+        "distance_to_inferred_site_km": 1182.8
+      },
+      "summary_zh": "時間與空域吻合公開任務「Long March 4B | Unknown Payload」；受影響航路：B215, B330, W112；涵蓋 5 筆 NOTAM。",
+      "trajectory_line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2983,
+            40.9606
+          ],
+          [
+            103.77093,
+            39.12373
+          ],
+          [
+            103.77093,
+            39.12373
+          ],
+          [
+            103.79445,
+            37.68243
+          ],
+          [
+            103.79445,
+            37.68243
+          ]
+        ]
+      }
+    }
+  ]
 }

@@ -1,24 +1,26 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-25T10:46:22Z",
-  "last_checked_at": "2026-12-25T10:46:22Z",
+  "generated_at": "2026-12-25T15:40:08Z",
+  "last_checked_at": "2026-12-25T15:40:08Z",
   "min_score_threshold": 6,
   "expire_grace_hours": 0,
-  "total_count": 2,
-  "mapped_count": 2,
-  "unmapped_count": 0,
-  "airway_closure_count": 0,
-  "event_cluster_count": 0,
+  "total_count": 7,
+  "mapped_count": 6,
+  "unmapped_count": 1,
+  "airway_closure_count": 5,
+  "event_cluster_count": 1,
   "counts_by_threat_level": {
     "P1": 0,
-    "P2": 2,
+    "P2": 7,
     "P3": 0,
     "P4": 0
   },
   "counts_by_category": {
+    "AIRWAY_CLOSURE": 5,
     "MILITARY_EXERCISE": 2
   },
   "active_firs": [
+    "ZLHW",
     "ZSHA"
   ],
   "firs_catalog": {
