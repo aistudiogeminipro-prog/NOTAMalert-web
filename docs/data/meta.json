@@ -1,27 +1,29 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-25T15:40:08Z",
-  "last_checked_at": "2026-12-25T15:40:08Z",
+  "generated_at": "2026-12-25T21:17:47Z",
+  "last_checked_at": "2026-12-25T21:17:47Z",
   "min_score_threshold": 6,
   "expire_grace_hours": 0,
-  "total_count": 7,
-  "mapped_count": 6,
-  "unmapped_count": 1,
-  "airway_closure_count": 5,
-  "event_cluster_count": 1,
+  "total_count": 15,
+  "mapped_count": 11,
+  "unmapped_count": 4,
+  "airway_closure_count": 10,
+  "event_cluster_count": 2,
   "counts_by_threat_level": {
     "P1": 0,
-    "P2": 7,
-    "P3": 0,
+    "P2": 12,
+    "P3": 3,
     "P4": 0
   },
   "counts_by_category": {
-    "AIRWAY_CLOSURE": 5,
-    "MILITARY_EXERCISE": 2
+    "AIRWAY_CLOSURE": 10,
+    "MILITARY_EXERCISE": 2,
+    "RESTRICTED_AIRSPACE": 3
   },
   "active_firs": [
     "ZLHW",
-    "ZSHA"
+    "ZSHA",
+    "ZWUQ"
   ],
   "firs_catalog": {
     "RCAA": "台北飛航情報區",
