@@ -1,22 +1,26 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-25T09:45:00Z",
-  "last_checked_at": "2026-12-25T09:45:00Z",
+  "generated_at": "2026-12-25T10:46:22Z",
+  "last_checked_at": "2026-12-25T10:46:22Z",
   "min_score_threshold": 6,
   "expire_grace_hours": 0,
-  "total_count": 0,
-  "mapped_count": 0,
+  "total_count": 2,
+  "mapped_count": 2,
   "unmapped_count": 0,
   "airway_closure_count": 0,
   "event_cluster_count": 0,
   "counts_by_threat_level": {
     "P1": 0,
-    "P2": 0,
+    "P2": 2,
     "P3": 0,
     "P4": 0
   },
-  "counts_by_category": {},
-  "active_firs": [],
+  "counts_by_category": {
+    "MILITARY_EXERCISE": 2
+  },
+  "active_firs": [
+    "ZSHA"
+  ],
   "firs_catalog": {
     "RCAA": "台北飛航情報區",
     "RCTP": "台北桃園",
