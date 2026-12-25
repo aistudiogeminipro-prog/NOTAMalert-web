@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="NOTAMalert — 東亞與台海空域航行通告（NOTAM）即時空間態勢監控儀表板（僅供 OSINT 資訊參考，非供飛航導航使用）。">
+  <title>NOTAMalert — 空域情報空間監視儀表板</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B2E43'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23E2E8F0' stroke-width='1.8' stroke-opacity='0.45'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='none' stroke='%2338BDF8' stroke-width='1.6'/%3E%3Cpath d='M16 16L23 9.5' stroke='%23F87171' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-left">
+        <button id="sidebar-toggle" class="icon-btn topbar-menu-btn" type="button" aria-label="展開或收合側邊欄" aria-controls="sidebar" aria-expanded="true" title="展開/收合側邊欄">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+
+        <div class="brand" aria-label="NOTAMalert">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+              <circle cx="16" cy="16" r="12.5" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5"></circle>
+              <circle cx="16" cy="16" r="7.5" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="3 2"></circle>
+              <line x1="16" y1="2.5" x2="16" y2="6" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></line>
+              <line x1="16" y1="26" x2="16" y2="29.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></line>
+              <line x1="2.5" y1="16" x2="6" y2="16" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></line>
+              <line x1="26" y1="16" x2="29.5" y2="16" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></line>
+              <path d="M16 16L24 8.5" stroke="#F87171" stroke-width="2.1" stroke-linecap="round"></path>
+              <path d="M16 16L16 9" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"></path>
+              <circle cx="16" cy="16" r="2.2" fill="#FFFFFF"></circle>
+            </svg>
+          </span>
+          <div class="brand-text">
+            <span class="brand-title">NOTAMalert</span>
+            <span class="brand-subtitle">東亞與台海空域情報監視</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-metrics" aria-label="即時統計">
+        <div class="metric-pill" title="目前資料集總筆數">
+          <span class="metric-label">通告</span>
+          <span id="metric-total" class="metric-value">--</span>
+        </div>
+        <div class="metric-pill" title="已定位禁航/危險區數量">
+          <span class="metric-label">空域</span>
+          <span id="metric-zones" class="metric-value">--</span>
+        </div>
+        <div class="metric-pill" title="受影響關閉航路">
+          <span class="metric-label">航路</span>
+          <span id="metric-airways" class="metric-value">--</span>
+        </div>
+        <div class="metric-pill" title="關聯事件集群數">
+          <span class="metric-label">事件</span>
+          <span id="metric-events" class="metric-value">--</span>
+        </div>
+        <div class="metric-updated-wrap" title="資料最後檢查/更新時間 (UTC+8)">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="metric-updated" class="metric-updated">載入中…</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="toggle-spaceports" class="tool-btn is-active" type="button" aria-pressed="true" title="顯示或隱藏航太發射場">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 3 21 12 12 21 3 12 12 3"></polygon>
+          </svg>
+          <span class="tool-btn-label">發射場</span>
+        </button>
+
+        <button id="toggle-labels" class="tool-btn is-active" type="button" aria-pressed="true" title="顯示或隱藏地圖標註">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+            <line x1="7" y1="7" x2="7.01" y2="7"></line>
+          </svg>
+          <span class="tool-btn-label">標註</span>
+        </button>
+
+        <button id="toggle-theme" class="tool-btn" type="button" aria-pressed="false" title="切換亮色 / 暗色戰術主題">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="tool-btn-label" id="theme-btn-label">暗色</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="app-body">
+      <!-- Mobile Sidebar Backdrop -->
+      <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+      <!-- Left Control Sidebar -->
+      <aside id="sidebar" class="sidebar" aria-label="篩選與清單">
+        <!-- Mobile Compact Metrics Strip -->
+        <div class="sidebar-mobile-metrics" aria-hidden="true">
+          <span id="mobile-updated-note" class="mobile-updated-note">非供飛航導航使用 · OSINT 參考</span>
+        </div>
+
+        <!-- Panel Tabs -->
+        <nav class="sidebar-tabs" role="tablist" aria-label="情資檢視模式">
+          <button id="tab-notams" class="sidebar-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-notams">
+            <span>航行通告</span>
+            <span id="tab-notams-count" class="tab-count">0</span>
+          </button>
+          <button id="tab-events" class="sidebar-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-events">
+            <span>事件與發射</span>
+            <span id="tab-events-count" class="tab-count">0</span>
+          </button>
+        </nav>
+
+        <!-- NOTAMs Filter & List Panel -->
+        <section id="panel-notams" class="sidebar-panel active" role="tabpanel" aria-labelledby="tab-notams">
+          <div class="filter-section">
+            <div class="search-row">
+              <svg class="search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="search-input" class="search-input" type="search" placeholder="搜尋編號、FIR、航路 (M503)、航點或內文…" autocomplete="off" spellcheck="false">
+            </div>
+
+            <div class="select-grid">
+              <label class="field-group">
+                <span class="field-label">飛航情報區 / 機場</span>
+                <select id="fir-select" class="field-select">
+                  <option value="ALL">全部區域 (ALL)</option>
+                </select>
+              </label>
+
+              <label class="field-group">
+                <span class="field-label">資料集 / 月份封存</span>
+                <select id="dataset-select" class="field-select">
+                  <option value="active">即時監控 (Active)</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="chip-group">
+              <span class="field-label">時間窗口</span>
+              <div id="time-window-chips" class="chip-row" role="group" aria-label="時間窗口篩選">
+                <button type="button" class="chip active" data-window="all">全部</button>
+                <button type="button" class="chip" data-window="active_now">生效中</button>
+                <button type="button" class="chip" data-window="next_24h">24 小時內</button>
+                <button type="button" class="chip" data-window="next_7d">7 天內</button>
+              </div>
+            </div>
+
+            <div class="chip-group">
+              <span class="field-label">威脅等級</span>
+              <div id="threat-chips" class="chip-row" role="group" aria-label="威脅等級篩選">
+                <button type="button" class="chip active" data-threat="ALL">全部</button>
+                <button type="button" class="chip chip-p1" data-threat="P1">P1</button>
+                <button type="button" class="chip chip-p2" data-threat="P2">P2</button>
+                <button type="button" class="chip chip-p3" data-threat="P3">P3</button>
+                <button type="button" class="chip chip-p4" data-threat="P4">P4</button>
+              </div>
+            </div>
+
+            <div class="chip-group">
+              <span class="field-label">活動類別</span>
+              <div id="category-chips" class="chip-row" role="group" aria-label="活動類別篩選">
+                <button type="button" class="chip active" data-cat="ALL">全部</button>
+                <button type="button" class="chip" data-cat="ROCKET_SPACE">火箭航太</button>
+                <button type="button" class="chip" data-cat="MILITARY_EXERCISE">軍事演訓</button>
+                <button type="button" class="chip" data-cat="AIRWAY_CLOSURE">航路關閉</button>
+                <button type="button" class="chip" data-cat="KINMEN_CALIBRATION">金門校飛</button>
+                <button type="button" class="chip" data-cat="RESTRICTED_AIRSPACE">臨時禁航</button>
+              </div>
+            </div>
+
+            <div class="chip-group">
+              <span class="field-label">空間圖形</span>
+              <div id="geom-chips" class="chip-row" role="group" aria-label="空間圖形篩選">
+                <button type="button" class="chip active" data-geom="all">全部</button>
+                <button type="button" class="chip" data-geom="polygon">空域多邊形</button>
+                <button type="button" class="chip" data-geom="airway">航路走廊</button>
+                <button type="button" class="chip" data-geom="none">無座標</button>
+              </div>
+            </div>
+
+            <div id="active-filter-tags" class="active-filter-tags" aria-live="polite"></div>
+
+            <div class="result-bar">
+              <span id="result-count-label" class="result-count">顯示 0 筆</span>
+              <button id="reset-filters-btn" class="text-btn" type="button">重設篩選</button>
+            </div>
+          </div>
+
+          <div id="notam-list" class="card-list" role="list" aria-label="NOTAM 通告清單"></div>
+        </section>
+
+        <!-- Events & Upcoming Launches Panel -->
+        <section id="panel-events" class="sidebar-panel" role="tabpanel" aria-labelledby="tab-events" hidden>
+          <div class="events-section">
+            <div class="section-heading">
+              <span>關聯事件集群</span>
+              <span class="section-hint">點擊顯示推估彈道與發射場</span>
+            </div>
+            <div id="event-list" class="card-list" role="list" aria-label="關聯事件清單"></div>
+          </div>
+
+          <div class="launches-section">
+            <div class="section-heading">
+              <span>近期太空發射預報</span>
+              <span id="launches-count" class="tab-count">0</span>
+            </div>
+            <div id="launch-list" class="card-list" role="list" aria-label="近期太空發射清單"></div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Map Canvas Stage -->
+      <main class="map-stage" aria-label="互動式空域地圖">
+        <div id="map" class="map-canvas"></div>
+
+        <!-- Toast Notification (Top-Center below topbar) -->
+        <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+        <!-- Floating Map Action Controls (Top-Right) -->
+        <div class="map-controls" role="toolbar" aria-label="地圖控制">
+          <button id="clear-event-btn" class="map-ctrl-btn map-ctrl-danger" type="button" hidden title="清除彈道與事件覆蓋層">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span>清除彈道</span>
+          </button>
+          <button id="reset-view-btn" class="map-ctrl-btn" type="button" title="重設至台海與東亞視角">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="8"></circle>
+              <line x1="12" y1="2" x2="12" y2="5"></line>
+              <line x1="12" y1="19" x2="12" y2="22"></line>
+              <line x1="2" y1="12" x2="5" y2="12"></line>
+              <line x1="19" y1="12" x2="22" y2="12"></line>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+            <span>重設視角</span>
+          </button>
+        </div>
+
+        <!-- Compact Legend (Bottom-Left) -->
+        <div class="map-legend" id="map-legend" aria-label="圖例">
+          <button type="button" class="legend-toggle" id="legend-toggle" aria-expanded="true" aria-controls="legend-body">
+            <span>圖例</span>
+            <svg class="legend-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="legend-body" id="legend-body">
+            <div class="legend-item"><span class="swatch swatch-p1"></span><span>P1 極高威脅 (9–10)</span></div>
+            <div class="legend-item"><span class="swatch swatch-p2"></span><span>P2 高威脅 (7–8)</span></div>
+            <div class="legend-item"><span class="swatch swatch-p3"></span><span>P3 中等威脅 (4–6)</span></div>
+            <div class="legend-item"><span class="swatch swatch-p4"></span><span>P4 低威脅 (1–3)</span></div>
+            <div class="legend-sep"></div>
+            <div class="legend-item"><span class="swatch-line swatch-line-airway"></span><span>關閉航路與航點</span></div>
+            <div class="legend-item"><span class="swatch-line swatch-line-traj"></span><span>推估發射彈道</span></div>
+            <div class="legend-item"><span class="swatch-diamond"></span><span>航太發射場</span></div>
+            <div class="legend-disclaimer">僅供公開情報參考，非供飛航導航</div>
+          </div>
+        </div>
+
+        <!-- Right Detail Drawer -->
+        <aside id="detail-drawer" class="detail-drawer" aria-label="NOTAM 詳細情報" aria-hidden="true" hidden>
+          <div class="drawer-header">
+            <div class="drawer-header-top">
+              <div id="drawer-badges" class="drawer-badges"></div>
+              <button id="drawer-close" class="icon-btn drawer-close-btn" type="button" aria-label="關閉詳細面板" title="關閉 (Esc)">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+            <h2 id="drawer-title" class="drawer-title">—</h2>
+            <p id="drawer-region" class="drawer-region">—</p>
+            <div id="overlap-pager" class="overlap-pager" hidden aria-label="重疊圖形切換"></div>
+          </div>
+          <div id="drawer-body" class="drawer-body"></div>
+        </aside>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="./assets/map.js"></script>
+  <script src="./assets/filter.js"></script>
+</body>
+</html>

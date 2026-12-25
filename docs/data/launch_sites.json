@@ -1,0 +1,116 @@
+{
+  "updated_at": "2026-12-25T00:00:00Z",
+  "description": "Catalog of major East Asia / Western Pacific spaceports and missile/aerospace test ranges for OSINT trajectory correlation.",
+  "sites": [
+    {
+      "id": "jiuquan",
+      "name": "Jiuquan Satellite Launch Center",
+      "name_zh": "酒泉衛星發射中心",
+      "country": "CN",
+      "type": "spaceport",
+      "lon": 100.2983,
+      "lat": 40.9606,
+      "typical_azimuths_deg": [95, 195],
+      "notes": "Northwest China orbital & crewed launch center; downrange corridors cross central/southeast China or NW test ranges."
+    },
+    {
+      "id": "taiyuan",
+      "name": "Taiyuan Satellite Launch Center",
+      "name_zh": "太原衛星發射中心",
+      "country": "CN",
+      "type": "spaceport",
+      "lon": 111.6080,
+      "lat": 38.8491,
+      "typical_azimuths_deg": [170, 210],
+      "notes": "Primary sun-synchronous/polar launch site; southerly tracks pass near East China Sea / Taiwan Strait / South China Sea."
+    },
+    {
+      "id": "xichang",
+      "name": "Xichang Satellite Launch Center",
+      "name_zh": "西昌衛星發射中心",
+      "country": "CN",
+      "type": "spaceport",
+      "lon": 102.0266,
+      "lat": 28.2460,
+      "typical_azimuths_deg": [85, 145],
+      "notes": "Southwest China GEO/lunar/Beidou launch site; easterly trajectories frequently cross Fujian, Taiwan Strait, and Philippine Sea."
+    },
+    {
+      "id": "wenchang",
+      "name": "Wenchang Space Launch Site",
+      "name_zh": "文昌航太發射場",
+      "country": "CN",
+      "type": "spaceport",
+      "lon": 110.9511,
+      "lat": 19.6145,
+      "typical_azimuths_deg": [90, 175],
+      "notes": "Hainan heavy-lift coastal launch site; downrange drop zones cover South China Sea, Luzon Strait, and Western Pacific."
+    },
+    {
+      "id": "haiyang",
+      "name": "Oriental Spaceport (Haiyang)",
+      "name_zh": "山東海陽東方航天港",
+      "country": "CN",
+      "type": "sea_launch",
+      "lon": 121.2100,
+      "lat": 36.6800,
+      "typical_azimuths_deg": [120, 200],
+      "notes": "Yellow Sea mobile sea-launch staging port; southerly polar/SSO launches traverse East China Sea & Okinawa/Taiwan corridors."
+    },
+    {
+      "id": "tanegashima",
+      "name": "Tanegashima Space Center",
+      "name_zh": "日本種子島宇宙中心",
+      "country": "JP",
+      "type": "spaceport",
+      "lon": 130.9694,
+      "lat": 30.3910,
+      "typical_azimuths_deg": [70, 175],
+      "notes": "JAXA primary launch center for H3 rockets; easterly/southerly trajectories affect RJJJ / Philippine Sea."
+    },
+    {
+      "id": "uchinoura",
+      "name": "Uchinoura Space Center",
+      "name_zh": "日本內之浦宇宙空間觀測所",
+      "country": "JP",
+      "type": "spaceport",
+      "lon": 131.0791,
+      "lat": 31.2519,
+      "typical_azimuths_deg": [70, 185],
+      "notes": "JAXA solid-rocket (Epsilon/SS-520) launch facility affecting Fukuoka FIR and Western Pacific."
+    },
+    {
+      "id": "naro",
+      "name": "Naro Space Center",
+      "name_zh": "韓國羅老宇宙中心",
+      "country": "KR",
+      "type": "spaceport",
+      "lon": 127.5351,
+      "lat": 34.4319,
+      "typical_azimuths_deg": [155, 195],
+      "notes": "KARI Nuri launch site; southerly trajectories pass Jeju / East China Sea / Philippine Sea."
+    },
+    {
+      "id": "sohae",
+      "name": "Sohae Satellite Launching Station",
+      "name_zh": "西海衛星發射場 (東倉里)",
+      "country": "KP",
+      "type": "spaceport",
+      "lon": 124.7053,
+      "lat": 39.6601,
+      "typical_azimuths_deg": [175, 200],
+      "notes": "Southerly launch corridor over Yellow Sea / East China Sea west of Okinawa."
+    },
+    {
+      "id": "korla",
+      "name": "Korla / Lop Nur Test Corridor",
+      "name_zh": "新疆庫爾勒/西北測評空域",
+      "country": "CN",
+      "type": "test_range",
+      "lon": 86.1500,
+      "lat": 41.7300,
+      "typical_azimuths_deg": [0, 360],
+      "notes": "Inland missile defense, hypersonic, and ballistic test complex (ZWUQ/ZLHW FIR)."
+    }
+  ]
+}

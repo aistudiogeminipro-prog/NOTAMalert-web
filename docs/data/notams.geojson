@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "schema_version": "1.1.0",
+  "metadata": {
+    "generated_at": "2026-12-25T09:45:00Z",
+    "min_score_threshold": 6,
+    "expire_grace_hours": 0,
+    "total_count": 0,
+    "mapped_count": 0,
+    "unmapped_count": 0,
+    "airway_closure_count": 0,
+    "event_cluster_count": 0,
+    "counts_by_threat_level": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0,
+      "P4": 0
+    },
+    "counts_by_category": {},
+    "active_firs": []
+  },
+  "features": []
+}

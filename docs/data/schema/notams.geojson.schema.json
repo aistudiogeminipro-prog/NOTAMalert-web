@@ -1,0 +1,319 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aistudiogeminipro-prog.github.io/NOTAMalert/data/schema/notams.geojson.schema.json",
+  "title": "NOTAMalert GeoJSON FeatureCollection v1.1.0",
+  "type": "object",
+  "required": ["type", "schema_version", "metadata", "features"],
+  "additionalProperties": false,
+  "properties": {
+    "type": { "const": "FeatureCollection" },
+    "schema_version": { "type": "string", "const": "1.1.0" },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "generated_at",
+        "min_score_threshold",
+        "expire_grace_hours",
+        "total_count",
+        "mapped_count",
+        "unmapped_count",
+        "airway_closure_count",
+        "event_cluster_count",
+        "counts_by_threat_level",
+        "counts_by_category",
+        "active_firs"
+      ],
+      "properties": {
+        "generated_at": { "type": "string", "format": "date-time" },
+        "min_score_threshold": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "expire_grace_hours": { "type": "integer", "minimum": 0 },
+        "total_count": { "type": "integer", "minimum": 0 },
+        "mapped_count": { "type": "integer", "minimum": 0 },
+        "unmapped_count": { "type": "integer", "minimum": 0 },
+        "airway_closure_count": { "type": "integer", "minimum": 0 },
+        "event_cluster_count": { "type": "integer", "minimum": 0 },
+        "counts_by_threat_level": {
+          "type": "object",
+          "properties": {
+            "P1": { "type": "integer", "minimum": 0 },
+            "P2": { "type": "integer", "minimum": 0 },
+            "P3": { "type": "integer", "minimum": 0 },
+            "P4": { "type": "integer", "minimum": 0 }
+          },
+          "additionalProperties": false
+        },
+        "counts_by_category": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "active_firs": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[A-Z]{4}$" }
+        }
+      }
+    },
+    "features": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/NotamFeature" }
+    }
+  },
+  "$defs": {
+    "Position": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "number", "minimum": -180, "maximum": 180 },
+        { "type": "number", "minimum": -90, "maximum": 90 }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "LinearRing": {
+      "type": "array",
+      "minItems": 4,
+      "items": { "$ref": "#/$defs/Position" }
+    },
+    "PolygonGeometry": {
+      "type": "object",
+      "required": ["type", "coordinates"],
+      "properties": {
+        "type": { "const": "Polygon" },
+        "coordinates": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/LinearRing" }
+        }
+      }
+    },
+    "MultiPolygonGeometry": {
+      "type": "object",
+      "required": ["type", "coordinates"],
+      "properties": {
+        "type": { "const": "MultiPolygon" },
+        "coordinates": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/LinearRing" }
+          }
+        }
+      }
+    },
+    "LineStringGeometry": {
+      "type": "object",
+      "required": ["type", "coordinates"],
+      "properties": {
+        "type": { "const": "LineString" },
+        "coordinates": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/Position" }
+        }
+      }
+    },
+    "MultiLineStringGeometry": {
+      "type": "object",
+      "required": ["type", "coordinates"],
+      "properties": {
+        "type": { "const": "MultiLineString" },
+        "coordinates": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "$ref": "#/$defs/Position" }
+          }
+        }
+      }
+    },
+    "AirwayClosureSegment": {
+      "type": "object",
+      "required": ["airway", "resolved", "resolution_method"],
+      "properties": {
+        "airway": { "type": "string" },
+        "from_fix": { "type": ["string", "null"] },
+        "to_fix": { "type": ["string", "null"] },
+        "waypoints": { "type": "array", "items": { "type": "string" } },
+        "waypoint_coords": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ident", "lon", "lat"],
+            "properties": {
+              "ident": { "type": "string" },
+              "lon": { "type": "number" },
+              "lat": { "type": "number" }
+            }
+          }
+        },
+        "resolved": { "type": "boolean" },
+        "resolution_method": {
+          "type": "string",
+          "enum": [
+            "e_airway_coords",
+            "navdata_airway_segment",
+            "navdata_waypoint_line",
+            "navdata_airway_full",
+            "unresolved"
+          ]
+        },
+        "length_km": { "type": ["number", "null"], "minimum": 0 }
+      }
+    },
+    "NotamFeature": {
+      "type": "object",
+      "required": ["type", "id", "geometry", "properties"],
+      "properties": {
+        "type": { "const": "Feature" },
+        "id": { "type": "string" },
+        "bbox": {
+          "type": ["array", "null"],
+          "prefixItems": [
+            { "type": "number" },
+            { "type": "number" },
+            { "type": "number" },
+            { "type": "number" }
+          ],
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "geometry": {
+          "oneOf": [
+            { "$ref": "#/$defs/PolygonGeometry" },
+            { "$ref": "#/$defs/MultiPolygonGeometry" },
+            { "$ref": "#/$defs/LineStringGeometry" },
+            { "$ref": "#/$defs/MultiLineStringGeometry" },
+            { "type": "null" }
+          ]
+        },
+        "properties": {
+          "type": "object",
+          "required": [
+            "feature_id",
+            "notam_id",
+            "location",
+            "region_name",
+            "status_code",
+            "status_label",
+            "eval_category",
+            "eval_category_label",
+            "eval_score",
+            "threat_level",
+            "eval_source",
+            "is_taiwan_risk",
+            "is_kinmen",
+            "is_long_duration",
+            "is_perm",
+            "is_est",
+            "has_geometry",
+            "geometry_source",
+            "lower_limit",
+            "upper_limit",
+            "altitude_ft",
+            "spatial_metrics",
+            "airway_names",
+            "airway_closures",
+            "correlatable",
+            "event_cluster_id",
+            "description",
+            "intel_summary",
+            "intel_brief",
+            "raw_text",
+            "exported_at"
+          ],
+          "properties": {
+            "feature_id": { "type": "string" },
+            "notam_id": { "type": "string" },
+            "location": { "type": "string" },
+            "region_name": { "type": "string" },
+            "status_code": { "type": "string", "enum": ["NOTAMN", "NOTAMR", "NOTAMC", "UNKNOWN"] },
+            "status_label": { "type": "string" },
+            "replaces_id": { "type": ["string", "null"] },
+            "replaced_by_id": { "type": ["string", "null"] },
+            "q_line": { "type": "string" },
+            "q_code": { "type": ["string", "null"] },
+            "eval_category": {
+              "type": "string",
+              "enum": [
+                "ROCKET_SPACE",
+                "MILITARY_EXERCISE",
+                "KINMEN_CALIBRATION",
+                "AIRWAY_CLOSURE",
+                "RESTRICTED_AIRSPACE",
+                "LONG_TERM_ROUTINE",
+                "CIVIL_DRONE",
+                "ROUTINE_MAINTENANCE",
+                "OTHER_CIVIL"
+              ]
+            },
+            "eval_category_label": { "type": "string" },
+            "eval_score": { "type": "integer", "minimum": 1, "maximum": 10 },
+            "threat_level": { "type": "string", "enum": ["P1", "P2", "P3", "P4"] },
+            "eval_source": { "type": "string", "enum": ["jev", "heuristic"] },
+            "is_taiwan_risk": { "type": "boolean" },
+            "is_kinmen": { "type": "boolean" },
+            "is_long_duration": { "type": "boolean" },
+            "issue_time_utc": { "type": ["string", "null"], "format": "date-time" },
+            "start_time_utc": { "type": ["string", "null"], "format": "date-time" },
+            "end_time_utc": { "type": ["string", "null"], "format": "date-time" },
+            "issue_time_tw": { "type": "string" },
+            "start_time_tw": { "type": "string" },
+            "end_time_tw": { "type": "string" },
+            "duration_days": { "type": ["number", "null"], "minimum": 0 },
+            "duration_hours": { "type": ["number", "null"], "minimum": 0 },
+            "is_perm": { "type": "boolean" },
+            "is_est": { "type": "boolean" },
+            "schedule": { "type": "string" },
+            "lower_limit": { "type": "string" },
+            "upper_limit": { "type": "string" },
+            "altitude_ft": {
+              "type": "object",
+              "properties": {
+                "lower": { "type": ["integer", "null"] },
+                "upper": { "type": ["integer", "null"] }
+              }
+            },
+            "has_geometry": { "type": "boolean" },
+            "geometry_source": {
+              "type": "string",
+              "enum": [
+                "e_polygon",
+                "q_circle",
+                "e_airway_coords",
+                "navdata_airway_segment",
+                "navdata_waypoint_line",
+                "navdata_airway_full",
+                "none"
+              ]
+            },
+            "centroid": {
+              "oneOf": [{ "$ref": "#/$defs/Position" }, { "type": "null" }]
+            },
+            "spatial_metrics": {
+              "type": "object",
+              "properties": {
+                "area_km2": { "type": ["number", "null"] },
+                "length_km": { "type": ["number", "null"] },
+                "bearing_deg": { "type": ["number", "null"] }
+              }
+            },
+            "airway_names": { "type": "array", "items": { "type": "string" } },
+            "airway_closures": { "type": "array", "items": { "$ref": "#/$defs/AirwayClosureSegment" } },
+            "correlatable": { "type": "boolean" },
+            "event_cluster_id": { "type": ["string", "null"] },
+            "description": { "type": "string" },
+            "intel_summary": { "type": "string" },
+            "intel_brief": { "type": "string" },
+            "raw_text": { "type": "string" },
+            "exported_at": { "type": "string", "format": "date-time" },
+            "telegram_sent": { "type": "boolean" },
+            "archived_at": { "type": ["string", "null"], "format": "date-time" },
+            "archived_reason": { "type": ["string", "null"], "enum": ["expired", "cancelled", "replaced", "perm_ttl", null] }
+          }
+        }
+      }
+    }
+  }
+}
