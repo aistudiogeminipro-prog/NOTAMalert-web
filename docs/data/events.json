@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:05:48Z",
+  "generated_at": "2026-12-26T23:35:50Z",
   "event_count": 3,
   "events": [
     {
@@ -58,7 +58,7 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
         "distance_to_inferred_site_km": 1869.1
       },
       "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07?」；受影響航路：G470, W112；涵蓋 5 筆 NOTAM。",
