@@ -1,7 +1,81 @@
 {
-  "generated_at": "2026-12-25T21:17:44Z",
-  "event_count": 2,
+  "generated_at": "2026-12-26T20:05:48Z",
+  "event_count": 3,
   "events": [
+    {
+      "event_id": "EVT-20261227-EB76E8",
+      "inferred_type": "CONFIRMED_SPACE_LAUNCH",
+      "inferred_type_label": "🚀 已關聯公開航太發射任務",
+      "confidence": "high",
+      "window_start_utc": "2026-12-27T01:30:00Z",
+      "window_end_utc": "2026-12-27T14:00:00Z",
+      "notam_ids": [
+        "A6733/26",
+        "A6734/26",
+        "A6735/26",
+        "A6736/26",
+        "A6737/26"
+      ],
+      "feature_ids": [
+        "ZLHW_A6733/26",
+        "ZWUQ_A6734/26",
+        "ZWUQ_A6735/26",
+        "ZWUQ_A6736/26",
+        "ZWUQ_A6737/26"
+      ],
+      "notam_count": 5,
+      "airways_affected": [
+        "G470",
+        "W112"
+      ],
+      "firs_affected": [
+        "ZLHW",
+        "ZWUQ"
+      ],
+      "candidate_launch_site": {
+        "id": "haiyang",
+        "name": "Oriental Spaceport (Haiyang)",
+        "name_zh": "山東海陽東方航天港",
+        "lon": 121.21,
+        "lat": 36.68,
+        "type": "sea_launch"
+      },
+      "inferred_azimuth_deg": 272.3,
+      "azimuth_spread_deg": 0.0,
+      "matched_launch": {
+        "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+        "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+        "bucket": "upcoming",
+        "net": "2026-12-27T00:50:00Z",
+        "window_start": "2026-12-27T00:41:00Z",
+        "window_end": "2026-12-27T01:02:00Z",
+        "status": "Go",
+        "provider": "China Rocket Co. Ltd.",
+        "rocket": "Smart Dragon 3",
+        "pad_name": "Haiyang offshore launch location",
+        "location_name": "Haiyang Oriental Spaceport",
+        "country_code": "CHN",
+        "lat": 36.63133,
+        "lon": 121.19836,
+        "orbit": "LEO",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+        "distance_to_inferred_site_km": 1869.1
+      },
+      "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07?」；受影響航路：G470, W112；涵蓋 5 筆 NOTAM。",
+      "trajectory_line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            121.21,
+            36.68
+          ],
+          [
+            105.13907,
+            36.1187
+          ]
+        ]
+      }
+    },
     {
       "event_id": "EVT-20261226-E67ECF",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
