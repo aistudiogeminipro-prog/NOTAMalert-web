@@ -1,22 +1,22 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-25T21:17:47Z",
-  "last_checked_at": "2026-12-25T21:17:47Z",
+  "generated_at": "2026-12-26T05:41:28Z",
+  "last_checked_at": "2026-12-26T05:41:28Z",
   "min_score_threshold": 6,
   "expire_grace_hours": 0,
-  "total_count": 15,
+  "total_count": 14,
   "mapped_count": 11,
-  "unmapped_count": 4,
-  "airway_closure_count": 10,
+  "unmapped_count": 3,
+  "airway_closure_count": 9,
   "event_cluster_count": 2,
   "counts_by_threat_level": {
     "P1": 0,
-    "P2": 12,
+    "P2": 11,
     "P3": 3,
     "P4": 0
   },
   "counts_by_category": {
-    "AIRWAY_CLOSURE": 10,
+    "AIRWAY_CLOSURE": 9,
     "MILITARY_EXERCISE": 2,
     "RESTRICTED_AIRSPACE": 3
   },
@@ -55,5 +55,12 @@
     "ZPKM": "昆明飛航情報區",
     "ZUUU": "成都雙流/天府"
   },
-  "archive_months": []
+  "archive_months": [
+    {
+      "month": "2026-12",
+      "file": "2026-12.geojson",
+      "count": 1,
+      "updated_at": "2026-12-26T05:41:28Z"
+    }
+  ]
 }

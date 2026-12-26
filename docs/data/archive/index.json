@@ -1,5 +1,12 @@
 {
-  "updated_at": "2026-12-25T09:45:00Z",
+  "updated_at": "2026-12-26T05:41:28Z",
   "retention_months": 12,
-  "months": []
+  "months": [
+    {
+      "month": "2026-12",
+      "file": "2026-12.geojson",
+      "count": 1,
+      "updated_at": "2026-12-26T05:41:28Z"
+    }
+  ]
 }

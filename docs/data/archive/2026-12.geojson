@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "schema_version": "1.1.0",
+  "metadata": {
+    "generated_at": "2026-12-26T05:41:28Z",
+    "min_score_threshold": 6,
+    "expire_grace_hours": 0,
+    "total_count": 1,
+    "mapped_count": 0,
+    "unmapped_count": 1,
+    "airway_closure_count": 1,
+    "event_cluster_count": 1,
+    "counts_by_threat_level": {
+      "P1": 0,
+      "P2": 1,
+      "P3": 0,
+      "P4": 0
+    },
+    "counts_by_category": {
+      "AIRWAY_CLOSURE": 1
+    },
+    "active_firs": [
+      "ZWUQ"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ZWUQ_A6720/26",
+      "bbox": null,
+      "geometry": null,
+      "properties": {
+        "feature_id": "ZWUQ_A6720/26",
+        "notam_id": "A6720/26",
+        "location": "ZWUQ",
+        "region_name": "烏魯木齊飛航情報區 (新疆/庫爾勒/羅布泊西北戰略空域)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "ZWUQ/QARLC/IV/NBO/E/000/999/",
+        "q_code": "QARLC",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-25T16:41:00Z",
+        "start_time_utc": "2026-12-26T04:20:00Z",
+        "end_time_utc": "2026-12-26T05:40:00Z",
+        "issue_time_tw": "2026/12/26 00:41 (UTC+8)",
+        "start_time_tw": "2026/12/26 12:20 (UTC+8)",
+        "end_time_tw": "2026/12/26 13:40 (UTC+8)",
+        "duration_days": 0.06,
+        "duration_hours": 1.33,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "GND",
+        "upper_limit": "UNL",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 99999
+        },
+        "has_geometry": false,
+        "geometry_source": "none",
+        "centroid": null,
+        "spatial_metrics": {
+          "area_km2": null,
+          "length_km": null,
+          "bearing_deg": null
+        },
+        "airway_names": [],
+        "airway_closures": [],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261226-E67ECF",
+        "description": "FLW SEGMENT OF ATS RTE CLSD: 1. W187: SAKLU-60KM WEST OF OBDEG. 2. Y1: 110KM WEST OF MAGOD-120KM EAST OF SADAN. 3. L888: 90KM EAST OF SADAN-50KM WEST OF NOLEP.",
+        "intel_summary": "烏魯木齊飛航情報區（羅布泊西北戰略空域）於台灣時間 2026 年 12 月 26 日 12:20 至 13:40 實施大範圍空中走廊封控，關閉 W187、Y1 與 L888 等多條重要空中交通服務航路（ATS Route）之特定區段，高度限制由地面層（GND）至無限高（UNL）。綜合評判威脅等級為 8/10 分的高級別軍事或航天射擊活動管制。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n烏魯木齊飛航情報區（羅布泊西北戰略空域）於台灣時間 2026 年 12 月 26 日 12:20 至 13:40 實施大範圍空中走廊封控，關閉 W187、Y1 與 L888 等多條重要空中交通服務航路（ATS Route）之特定區段，高度限制由地面層（GND）至無限高（UNL）。綜合評判威脅等級為 8/10 分的高級別軍事或航天射擊活動管制。\n\n• 👤 *【人 (發布/執行主體)】*：烏魯木齊飛航情報區（ZWUQ）管轄當局，協同中國國家軍事或航天發射主管機關。\n\n• 📌 *【事 (通告本質與細節)】*：航路關閉（AIRWAY_CLOSURE）。 E 項內文具體關閉之航路區段為：1. W187航路：SAKLU 點至 OBDEG 點以西 60 公里處；2. Y1航路：MAGOD 點以西 110 公里處至 SADAN 點以東 120 公里處；3. L888航路：SADAN 點以東 90 公里處至 NOLEP 點以西 50 公里處。\n\n• ⏰ *【時 (生效時程)】*：台灣時間（UTC+8）2026 年 12 月 26 日 12:20 至 13:40（共計 1 小時 20 分鐘）。\n\n• 📍 *【地 (地理空域與要衝)】*：位於中國新疆自治區境內、庫爾勒與羅布泊西北側之戰略核心空域（烏魯木齊飛航情報區 ZWUQ）。垂直高度範圍自地面（GND）至無限高（UNL）。\n\n• 🛡️ *【物/防務與航務影響研判】*：此空域涵蓋中國重要之國防試驗與航天發射管制區（羅布泊周邊）。此次高達無限高（UNL）的航路全面封鎖，極高度指向該時段內將有彈道飛彈試射、高空戰略武器測試或航天飛行器發射任務，對亞歐大陸航路之過境航班將造成顯著之改道與空中交通管制壓力。",
+        "raw_text": "A6720/26 NOTAMN\nQ)ZWUQ/QARLC/IV/NBO/E/000/999/\nA)ZWUQ B)2612260420 C)2612260540 \nE) FLW SEGMENT OF ATS RTE CLSD:\n1. W187: SAKLU-60KM WEST OF OBDEG.\n2. Y1: 110KM WEST OF MAGOD-120KM EAST OF SADAN.\n3. L888: 90KM EAST OF SADAN-50KM WEST OF NOLEP.\nF)GND G)UNL",
+        "exported_at": "2026-12-25T21:17:16Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-26T05:41:27Z",
+        "archived_reason": "expired"
+      }
+    }
+  ]
+}
