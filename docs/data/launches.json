@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-26T23:35:50Z",
+  "updated_at": "2026-12-27T05:31:34Z",
   "source": "Launch Library 2 (TheSpaceDevs)",
   "launches": [
-    {
-      "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
-      "name": "Long March 6A | Yaogan 50-04",
-      "bucket": "previous",
-      "net": "2026-11-27T13:05:00Z",
-      "window_start": "2026-11-27T12:53:00Z",
-      "window_end": "2026-11-27T13:15:00Z",
-      "status": "Success",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 6A",
-      "pad_name": "Launch Complex 9A",
-      "location_name": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "country_code": "CHN",
-      "lat": 38.8583,
-      "lon": 111.5802,
-      "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/a6421db3-7c8a-4cf7-a659-cec195140f7f/"
-    },
     {
       "id": "13270554-4bdb-42ae-916f-1bb54492204f",
       "name": "Long March 6C | 4 satellites",
@@ -234,16 +216,16 @@
       "lat": 40.96048,
       "lon": 100.29806,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-      "bucket": "upcoming",
-      "net": "2026-12-27T00:50:00Z",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07",
+      "bucket": "previous",
+      "net": "2026-12-27T00:51:00Z",
       "window_start": "2026-12-27T00:41:00Z",
       "window_end": "2026-12-27T01:02:00Z",
-      "status": "Go",
+      "status": "Success",
       "provider": "China Rocket Co. Ltd.",
       "rocket": "Smart Dragon 3",
       "pad_name": "Haiyang offshore launch location",
@@ -252,7 +234,7 @@
       "lat": 36.63133,
       "lon": 121.19836,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -270,7 +252,7 @@
       "lat": 30.40094,
       "lon": 130.97564,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/"
     },
     {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
@@ -288,7 +270,7 @@
       "lat": 19.59755,
       "lon": 110.93648,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/"
     },
     {
       "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -306,7 +288,7 @@
       "lat": 33.54422,
       "lon": 135.8895,
       "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/"
     },
     {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
@@ -324,7 +306,7 @@
       "lat": 13.733,
       "lon": 80.235,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
     },
     {
       "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
@@ -342,7 +324,7 @@
       "lat": 31.25098,
       "lon": 131.08213,
       "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
     },
     {
       "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
@@ -361,6 +343,24 @@
       "lon": 130.97564,
       "orbit": "GTO",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
+    },
+    {
+      "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
+      "name": "LVM-3 | Gaganyaan-1",
+      "bucket": "upcoming",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": "TBD",
+      "provider": "Indian Space Research Organization",
+      "rocket": "Launch Vehicle Mark-3 (GSLV Mk III)",
+      "pad_name": "Satish Dhawan Space Centre Second Launch Pad",
+      "location_name": "Satish Dhawan Space Centre, India",
+      "country_code": "IND",
+      "lat": 13.7199,
+      "lon": 80.2304,
+      "orbit": "LEO",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/dfac5ab7-7017-454f-b6cf-eeed277a97b5/?format=json"
     }
   ]
 }

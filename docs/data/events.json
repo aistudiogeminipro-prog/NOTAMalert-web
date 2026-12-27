@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:35:50Z",
+  "generated_at": "2026-12-27T05:31:34Z",
   "event_count": 3,
   "events": [
     {
@@ -44,12 +44,12 @@
       "azimuth_spread_deg": 0.0,
       "matched_launch": {
         "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-        "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-        "bucket": "upcoming",
-        "net": "2026-12-27T00:50:00Z",
+        "name": "Smart Dragon 3 | Geely Constellation Group 07",
+        "bucket": "previous",
+        "net": "2026-12-27T00:51:00Z",
         "window_start": "2026-12-27T00:41:00Z",
         "window_end": "2026-12-27T01:02:00Z",
-        "status": "Go",
+        "status": "Success",
         "provider": "China Rocket Co. Ltd.",
         "rocket": "Smart Dragon 3",
         "pad_name": "Haiyang offshore launch location",
@@ -58,10 +58,10 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
         "distance_to_inferred_site_km": 1869.1
       },
-      "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07?」；受影響航路：G470, W112；涵蓋 5 筆 NOTAM。",
+      "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07」；受影響航路：G470, W112；涵蓋 5 筆 NOTAM。",
       "trajectory_line": {
         "type": "LineString",
         "coordinates": [
