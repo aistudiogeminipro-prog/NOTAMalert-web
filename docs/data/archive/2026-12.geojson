@@ -2,22 +2,22 @@
   "type": "FeatureCollection",
   "schema_version": "1.1.0",
   "metadata": {
-    "generated_at": "2026-12-27T12:26:46Z",
+    "generated_at": "2026-12-27T15:18:09Z",
     "min_score_threshold": 6,
     "expire_grace_hours": 0,
-    "total_count": 14,
-    "mapped_count": 14,
+    "total_count": 16,
+    "mapped_count": 16,
     "unmapped_count": 0,
-    "airway_closure_count": 13,
+    "airway_closure_count": 15,
     "event_cluster_count": 2,
     "counts_by_threat_level": {
       "P1": 0,
-      "P2": 13,
+      "P2": 15,
       "P3": 1,
       "P4": 0
     },
     "counts_by_category": {
-      "AIRWAY_CLOSURE": 13,
+      "AIRWAY_CLOSURE": 15,
       "RESTRICTED_AIRSPACE": 1
     },
     "active_firs": [
@@ -399,6 +399,263 @@
         "exported_at": "2026-12-26T20:05:43Z",
         "telegram_sent": true,
         "archived_at": "2026-12-27T12:26:46Z",
+        "archived_reason": "expired",
+        "is_airway_closure": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZWUQ_A6734/26",
+      "bbox": [
+        91.85222,
+        39.75167,
+        92.18,
+        41.62917
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.85222,
+            41.62917
+          ],
+          [
+            92.18,
+            39.75167
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "ZWUQ_A6734/26",
+        "notam_id": "A6734/26",
+        "location": "ZWUQ",
+        "region_name": "烏魯木齊飛航情報區 (新疆/庫爾勒/羅布泊西北戰略空域)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "ZWUQ/QARLT/IV/NBO/E/000/301/",
+        "q_code": "QARLT",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-26T16:57:00Z",
+        "start_time_utc": "2026-12-27T11:30:00Z",
+        "end_time_utc": "2026-12-27T14:00:00Z",
+        "issue_time_tw": "2026/12/27 00:57 (UTC+8)",
+        "start_time_tw": "2026/12/27 19:30 (UTC+8)",
+        "end_time_tw": "2026/12/27 22:00 (UTC+8)",
+        "duration_days": 0.1,
+        "duration_hours": 2.5,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "GND",
+        "upper_limit": "9200M AMSL",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 30184
+        },
+        "has_geometry": false,
+        "geometry_source": "navdata_airway_segment",
+        "centroid": [
+          92.01611,
+          40.69042
+        ],
+        "spatial_metrics": {
+          "area_km2": null,
+          "length_km": 210.59,
+          "bearing_deg": 172.4
+        },
+        "airway_names": [
+          "W192"
+        ],
+        "airway_closures": [
+          {
+            "airway": "W192",
+            "from_fix": "ESDEX",
+            "to_fix": "RUSDI",
+            "waypoints": [
+              "ESDEX",
+              "RUSDI"
+            ],
+            "waypoint_coords": [
+              {
+                "ident": "ESDEX",
+                "lon": 91.85222,
+                "lat": 41.62917
+              },
+              {
+                "ident": "RUSDI",
+                "lon": 92.18,
+                "lat": 39.75167
+              }
+            ],
+            "resolved": true,
+            "resolution_method": "navdata_airway_segment",
+            "length_km": 210.59
+          }
+        ],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261227-EB76E8",
+        "description": "SEGMENT ESDEX-RUSDI OF ATS RTE W192 CLSD AT 9,200M AND BELOW.",
+        "intel_summary": "烏魯木齊飛航情報區之羅布泊西北戰略空域將於台灣時間 2026 年 12 月 27 日晚間進行空域管制，W192 航路 ESDEX 至 RUSDI 區段於 9,200 公尺及以下高度實施封閉。此舉顯示該內陸禁航區有高空靶試或戰術演訓活動，整體威脅評分為 8 分的高級別管制。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n烏魯木齊飛航情報區之羅布泊西北戰略空域將於台灣時間 2026 年 12 月 27 日晚間進行空域管制，W192 航路 ESDEX 至 RUSDI 區段於 9,200 公尺及以下高度實施封閉。此舉顯示該內陸禁航區有高空靶試或戰術演訓活動，整體威脅評分為 8 分的高級別管制。\n\n• 👤 *【人 (發布/執行主體)】*：烏魯木齊飛航情報區（ZWUQ）管轄單位與相關軍事航空管理部門。\n• 📌 *【事 (通告本質與細節)】*：實施航路關閉（AIRWAY_CLOSURE）。具體為國際民航航路 W192 的 ESDEX 至 RUSDI 區段，在 9,200 公尺（含）以下高度關閉，禁止民航機穿越。\n• ⏰ *【時 (生效時程)】*：台灣時間 2026 年 12 月 27 日 19:30 至 22:00（共計 2.5 小時）。\n• 📍 *【地 (地理空域與要衝)】*：位於烏魯木齊飛航情報區內之新疆、庫爾勒、羅布泊西北戰略空域；垂直高度限制由地面（GND）至海拔 9,200 公尺（約 30,184 英尺）AMSL。\n• 🛡️ *【物/防務與航務影響研判】*：該空域鄰近羅布泊試場，封空高度達 9,200 公尺顯示可能進行中高空導彈試射、無人機載具測試或大型軍事演訓。雖然 W192 局部關閉會迫使部分亞歐大陸航路進行區域繞飛，但因處於我國西北內陸戰略縱深，對第一島鏈及台海周邊之實質海空防務無直接影響，主要為區域內戰略武器測試之例行空域隔離。",
+        "raw_text": "A6734/26 NOTAMN\nQ)ZWUQ/QARLT/IV/NBO/E/000/301/\nA)ZWUQ B)2612271130 C)2612271400 \nE) SEGMENT ESDEX-RUSDI OF ATS RTE W192 CLSD AT 9,200M AND BELOW.\nF)GND G)9200M AMSL",
+        "exported_at": "2026-12-26T20:05:47Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-27T15:18:09Z",
+        "archived_reason": "expired",
+        "is_airway_closure": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZLHW_A6733/26",
+      "bbox": [
+        92.3,
+        39.08333,
+        96.10361,
+        40.1025
+      ],
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              92.3,
+              39.08333
+            ],
+            [
+              96.10361,
+              39.56361
+            ]
+          ],
+          [
+            [
+              94.6925,
+              40.1025
+            ],
+            [
+              92.3,
+              39.08333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "ZLHW_A6733/26",
+        "notam_id": "A6733/26",
+        "location": "ZLHW",
+        "region_name": "蘭州飛航情報區 (西北內陸/酒泉航太與飛彈測評空域)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "ZLHW/QARLT/IV/NBO/E/000/226/",
+        "q_code": "QARLT",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-26T14:38:00Z",
+        "start_time_utc": "2026-12-27T12:00:00Z",
+        "end_time_utc": "2026-12-27T14:00:00Z",
+        "issue_time_tw": "2026/12/26 22:38 (UTC+8)",
+        "start_time_tw": "2026/12/27 20:00 (UTC+8)",
+        "end_time_tw": "2026/12/27 22:00 (UTC+8)",
+        "duration_days": 0.08,
+        "duration_hours": 2.0,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "FL000",
+        "upper_limit": "FL226",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 22600
+        },
+        "has_geometry": false,
+        "geometry_source": "navdata_airway_segment",
+        "centroid": [
+          93.91664,
+          39.43237
+        ],
+        "spatial_metrics": {
+          "area_km2": null,
+          "length_km": 565.71,
+          "bearing_deg": 79.5
+        },
+        "airway_names": [
+          "W112",
+          "W187"
+        ],
+        "airway_closures": [
+          {
+            "airway": "W112",
+            "from_fix": "TUSLI",
+            "to_fix": "VIKUP",
+            "waypoints": [
+              "TUSLI",
+              "VIKUP"
+            ],
+            "waypoint_coords": [
+              {
+                "ident": "TUSLI",
+                "lon": 92.3,
+                "lat": 39.08333
+              },
+              {
+                "ident": "VIKUP",
+                "lon": 96.10361,
+                "lat": 39.56361
+              }
+            ],
+            "resolved": true,
+            "resolution_method": "navdata_airway_segment",
+            "length_km": 331.48
+          },
+          {
+            "airway": "W187",
+            "from_fix": "KARVI",
+            "to_fix": "TUSLI",
+            "waypoints": [
+              "KARVI",
+              "TUSLI"
+            ],
+            "waypoint_coords": [
+              {
+                "ident": "KARVI",
+                "lon": 94.6925,
+                "lat": 40.1025
+              },
+              {
+                "ident": "TUSLI",
+                "lon": 92.3,
+                "lat": 39.08333
+              }
+            ],
+            "resolved": true,
+            "resolution_method": "navdata_airway_segment",
+            "length_km": 234.23
+          }
+        ],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261227-EB76E8",
+        "description": "FLW SEGMENT OF ATS RTE CLSD AT 6,900M AND BELOW: 1.W112 : TUSLI - VIKUP. 2.W187 : KARVI - TUSLI.",
+        "intel_summary": "蘭州飛航情報區西北內陸酒泉航太與飛彈測評空域將於 2026 年 12 月 27 日晚間實施 W112 及 W187 航路之空中交通管制封控。在此期間，指定高度 6,900 公尺（約 FL226）以下之特定航段將暫時關閉，研判高度關聯西北內陸之航天發射或飛彈測評活動，整體空域威脅評分達 8 分的高級別警戒。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n蘭州飛航情報區西北內陸酒泉航太與飛彈測評空域將於 2026 年 12 月 27 日晚間實施 W112 及 W187 航路之空中交通管制封控。在此期間，指定高度 6,900 公尺（約 FL226）以下之特定航段將暫時關閉，研判高度關聯西北內陸之航天發射或飛彈測評活動，整體空域威脅評分達 8 分的高級別警戒。\n\n• 👤 *【人 (發布/執行主體)】*：蘭州飛航情報區（ZLHW）管轄單位與中共西北內陸航空管制及航太/飛彈測評相關防務部門。\n• 📌 *【事 (通告本質與細節)】*：實施空中交通服務航路（ATS RTE）局部關閉管制。受影響航段包含 W112 航路的 TUSLI 至 VIKUP 區間，以及 W187 航路的 KARVI 至 TUSLI 區間，限制高度為 6,900 公尺及以下。\n• ⏰ *【時 (生效時程)】*：台灣標準時間 (UTC+8) 2026 年 12 月 27 日 20:00 至 22:00（共計 2 小時，UTC 12:00 至 14:00）。\n• 📍 *【地 (地理空域與要衝)】*：位於蘭州飛航情報區（ZLHW）之西北內陸、酒泉航太與飛彈測評空域。垂直高度限制為地表起算至 FL226（約 6,900 公尺 / 22,600 英尺）以下之空層。\n• 🛡️ *【物/防務與航務影響研判】*：此封控區位於我國防空識別區之外的中國大陸西北內陸戰略縱深，主要影響區域內民航航路運行，迫使相關航班改道。從高度與地理特性研判，極高機率與酒泉衛星發射中心或內陸導彈試驗場之火箭發射載具殘骸落區管制或高空間標試驗有關，對第一島鏈台海正面防務無直接戰術影響，但須嚴密監控其戰略航天與飛彈試驗動態。",
+        "raw_text": "A6733/26 NOTAMN\nQ)ZLHW/QARLT/IV/NBO/E/000/226/\nA)ZLHW B)2612271200 C)2612271400 \nE) FLW SEGMENT OF ATS RTE CLSD AT 6,900M AND BELOW:\n1.W112 : TUSLI - VIKUP.\n2.W187 : KARVI - TUSLI.\nF)FL000 G)FL226",
+        "exported_at": "2026-12-26T14:52:07Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-27T15:18:09Z",
         "archived_reason": "expired",
         "is_airway_closure": true
       }

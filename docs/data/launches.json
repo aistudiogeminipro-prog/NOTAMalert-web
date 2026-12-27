@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-27T05:31:34Z",
+  "updated_at": "2026-12-27T15:18:09Z",
   "source": "Launch Library 2 (TheSpaceDevs)",
   "launches": [
-    {
-      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
-      "name": "Long March 6C | 4 satellites",
-      "bucket": "previous",
-      "net": "2026-11-29T03:53:00Z",
-      "window_start": "2026-11-29T03:46:00Z",
-      "window_end": "2026-11-29T04:15:00Z",
-      "status": "Success",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 6C",
-      "pad_name": "Launch Complex 16 CZ-6C Pad",
-      "location_name": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "country_code": "CHN",
-      "lat": 38.86913,
-      "lon": 111.57956,
-      "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/13270554-4bdb-42ae-916f-1bb54492204f/"
-    },
     {
       "id": "8b46d360-6b3b-423f-9036-d5568e485624",
       "name": "Kinetica 1 | Tiangang Group 01",
@@ -36,7 +18,7 @@
       "lat": 21.13333,
       "lon": 112.68333,
       "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8b46d360-6b3b-423f-9036-d5568e485624/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/8b46d360-6b3b-423f-9036-d5568e485624/?format=json"
     },
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -54,7 +36,7 @@
       "lat": 40.96912,
       "lon": 100.34333,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/e2523821-9760-4cb4-ad1f-7ce2e30419bd/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
     },
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -72,7 +54,7 @@
       "lat": 40.96048,
       "lon": 100.29806,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
     },
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -90,7 +72,7 @@
       "lat": 38.86313,
       "lon": 111.58957,
       "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -108,7 +90,7 @@
       "lat": 19.59755,
       "lon": 110.93648,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
     },
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -126,7 +108,7 @@
       "lat": 35.15,
       "lon": 120.76667,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
     },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -144,7 +126,7 @@
       "lat": 38.8583,
       "lon": 111.5802,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
     },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -162,7 +144,7 @@
       "lat": 19.59727,
       "lon": 110.93075,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
     },
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -180,7 +162,7 @@
       "lat": 40.96912,
       "lon": 100.34333,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
     },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -198,7 +180,7 @@
       "lat": 28.24706,
       "lon": 102.02901,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -216,7 +198,7 @@
       "lat": 40.96048,
       "lon": 100.29806,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -342,7 +324,7 @@
       "lat": 30.40094,
       "lon": 130.97564,
       "orbit": "GTO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/2cbdca30-7ede-47c3-bc09-61edc815dfb8/"
     },
     {
       "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
@@ -360,7 +342,7 @@
       "lat": 13.7199,
       "lon": 80.2304,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/dfac5ab7-7017-454f-b6cf-eeed277a97b5/?format=json"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/dfac5ab7-7017-454f-b6cf-eeed277a97b5/"
     }
   ]
 }

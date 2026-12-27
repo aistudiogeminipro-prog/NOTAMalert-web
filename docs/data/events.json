@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:26:46Z",
+  "generated_at": "2026-12-27T15:18:09Z",
   "event_count": 3,
   "events": [
     {
@@ -220,31 +220,122 @@
       }
     },
     {
-      "event_id": "EVT-20261228-C0F6F1",
+      "event_id": "EVT-20261228-9A1208",
       "inferred_type": "COORDINATED_AIRSPACE_CLOSURE",
       "inferred_type_label": "🛫 協同航路關閉/空域封控",
       "confidence": "medium",
-      "window_start_utc": "2026-12-28T02:39:00Z",
-      "window_end_utc": "2026-12-28T08:31:00Z",
+      "window_start_utc": "2026-12-28T01:30:00Z",
+      "window_end_utc": "2026-12-28T10:35:00Z",
       "notam_ids": [
         "A6718/26",
-        "A6719/26"
+        "A6719/26",
+        "A6738/26",
+        "A6739/26",
+        "A6740/26",
+        "A6741/26",
+        "A6742/26",
+        "A6743/26",
+        "A6744/26",
+        "A6745/26",
+        "A6746/26",
+        "E6041/26"
       ],
       "feature_ids": [
+        "RKRR_E6041/26",
+        "ZBPE_A6738/26",
+        "ZBPE_A6739/26",
+        "ZLHW_A6740/26",
+        "ZLHW_A6741/26",
+        "ZLHW_A6742/26",
+        "ZLHW_A6743/26",
+        "ZLHW_A6744/26",
         "ZWUQ_A6718/26",
-        "ZWUQ_A6719/26"
+        "ZWUQ_A6719/26",
+        "ZWUQ_A6745/26",
+        "ZWUQ_A6746/26"
       ],
-      "notam_count": 2,
-      "airways_affected": [],
+      "notam_count": 12,
+      "airways_affected": [
+        "B208",
+        "G343",
+        "W199",
+        "W28",
+        "W32",
+        "W64",
+        "W69",
+        "Y1"
+      ],
       "firs_affected": [
+        "RKRR",
+        "ZBPE",
+        "ZLHW",
         "ZWUQ"
       ],
-      "candidate_launch_site": null,
-      "inferred_azimuth_deg": null,
-      "azimuth_spread_deg": null,
+      "candidate_launch_site": {
+        "id": "uchinoura",
+        "name": "Uchinoura Space Center",
+        "name_zh": "日本內之浦宇宙空間觀測所",
+        "lon": 131.0791,
+        "lat": 31.2519,
+        "type": "spaceport"
+      },
+      "inferred_azimuth_deg": 292.9,
+      "azimuth_spread_deg": 27.2,
       "matched_launch": null,
-      "summary_zh": "多個情報區 (ZWUQ) 於相近時段同步發布航路關閉或空域封控；涵蓋 2 筆 NOTAM。",
-      "trajectory_line": null
+      "summary_zh": "多個情報區 (RKRR、ZBPE、ZLHW、ZWUQ) 於相近時段同步發布航路關閉或空域封控；受影響航路：B208, G343, W199, W28, W32, W64, W69, Y1；涵蓋 12 筆 NOTAM。",
+      "trajectory_line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            131.0791,
+            31.2519
+          ],
+          [
+            125.1307,
+            32.64179
+          ],
+          [
+            112.01667,
+            42.52833
+          ],
+          [
+            104.43991,
+            38.91607
+          ],
+          [
+            102.18194,
+            34.24208
+          ],
+          [
+            102.18194,
+            34.24208
+          ],
+          [
+            93.12807,
+            37.92242
+          ],
+          [
+            93.12807,
+            37.92242
+          ],
+          [
+            89.55097,
+            38.99686
+          ],
+          [
+            89.55097,
+            38.99686
+          ],
+          [
+            88.77355,
+            39.14138
+          ],
+          [
+            88.77355,
+            39.14138
+          ]
+        ]
+      }
     }
   ]
 }
