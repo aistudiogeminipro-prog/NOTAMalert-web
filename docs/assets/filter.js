@@ -956,6 +956,7 @@
       populateFirSelect();
       updateMetrics();
       renderAll();
+      callMap("fitIfOutOfView", lastFilteredFeatures);
       callMap(
         "showToast",
         target === "active" ? "已切換至即時活躍資料" : `已載入歸檔資料 (${target})`
@@ -1027,6 +1028,7 @@
     updateMetrics();
     renderEventsPanel();
     renderAll();
+    callMap("fitIfOutOfView", lastFilteredFeatures);
   }
 
   function bindChipGroup(containerId, dataAttr, stateKey) {
@@ -1078,6 +1080,9 @@
       firSelect.addEventListener("change", (e) => {
         state.filters.fir = e.target.value || "ALL";
         renderAll();
+        if (state.filters.fir !== "ALL") {
+          callMap("fitToFeatures", lastFilteredFeatures, true);
+        }
       });
     }
 

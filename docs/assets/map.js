@@ -21,6 +21,7 @@
     e_airway_coords: "電報航路座標",
     navdata_airway_segment: "航路資料庫區段",
     navdata_waypoint_line: "航點連線解析",
+    navdata_offset_line: "航點方位距離推算",
     navdata_airway_full: "完整航路幾何",
     none: "無空間幾何",
   };
@@ -1600,7 +1601,49 @@
           maxZoom: 10,
         });
       }
+    } else if (shouldZoom && !feature.geometry) {
+      showToast("此通告無空間座標，僅顯示文字研判");
     }
+  }
+
+  function getFeaturesLatLngBounds(features) {
+    if (!Array.isArray(features) || features.length === 0) return null;
+    let combined = null;
+    for (const f of features) {
+      const b = getFeatureLatLngBounds(f);
+      if (!b || !b.isValid()) continue;
+      combined = combined ? combined.extend(b) : L.latLngBounds(b.getSouthWest(), b.getNorthEast());
+    }
+    return combined;
+  }
+
+  function fitToFeatures(features, silent) {
+    if (!state.map) return false;
+    const target = Array.isArray(features) ? features : state.renderedFeatures;
+    const b = getFeaturesLatLngBounds(target);
+    if (!b || !b.isValid()) {
+      if (!silent) showToast("目前篩選結果沒有可定位的空間座標");
+      return false;
+    }
+    const isSmall = window.innerWidth <= 900;
+    state.map.fitBounds(b, {
+      paddingTopLeft: [48, 48],
+      paddingBottomRight: isSmall ? [48, 120] : [64, 64],
+      maxZoom: 9,
+    });
+    return true;
+  }
+
+  function fitIfOutOfView(features) {
+    if (!state.map) return false;
+    const target = Array.isArray(features) ? features : state.renderedFeatures;
+    const viewBounds = state.map.getBounds();
+    const anyVisible = target.some((f) => {
+      const fb = getFeatureLatLngBounds(f);
+      return fb && fb.isValid() && viewBounds.intersects(fb);
+    });
+    if (anyVisible) return false;
+    return fitToFeatures(target, true);
   }
 
   function closeDetail() {
@@ -1717,6 +1760,16 @@
         lblBtn.setAttribute("aria-pressed", String(state.showLabels));
         scheduleLabelLayout();
         showToast(state.showLabels ? "已顯示地圖標註" : "已隱藏地圖標註");
+      });
+    }
+
+    // Fit All button
+    const fitAllBtn = document.getElementById("fit-all-btn");
+    if (fitAllBtn) {
+      fitAllBtn.addEventListener("click", () => {
+        if (fitToFeatures(state.renderedFeatures, false)) {
+          showToast("已縮放至目前所有篩選通告");
+        }
       });
     }
 
@@ -1866,6 +1919,8 @@
     renderFeatures,
     renderSpaceports,
     focusFeature,
+    fitToFeatures,
+    fitIfOutOfView,
     closeDetail,
     focusEvent,
     clearEventOverlay,
