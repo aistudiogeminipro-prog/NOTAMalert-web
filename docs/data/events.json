@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:18:09Z",
-  "event_count": 3,
+  "generated_at": "2026-12-28T06:03:39Z",
+  "event_count": 4,
   "events": [
     {
       "event_id": "EVT-20261227-EB76E8",
@@ -61,7 +61,7 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
         "distance_to_inferred_site_km": 455.4
       },
       "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07」；受影響航路：G470, W112, W187, W191, W192；涵蓋 5 筆 NOTAM。",
@@ -220,7 +220,7 @@
       }
     },
     {
-      "event_id": "EVT-20261228-9A1208",
+      "event_id": "EVT-20261228-B38CD3",
       "inferred_type": "COORDINATED_AIRSPACE_CLOSURE",
       "inferred_type_label": "🛫 協同航路關閉/空域封控",
       "confidence": "medium",
@@ -238,6 +238,7 @@
         "A6744/26",
         "A6745/26",
         "A6746/26",
+        "A6750/26",
         "E6041/26"
       ],
       "feature_ids": [
@@ -249,12 +250,13 @@
         "ZLHW_A6742/26",
         "ZLHW_A6743/26",
         "ZLHW_A6744/26",
+        "ZLHW_A6750/26",
         "ZWUQ_A6718/26",
         "ZWUQ_A6719/26",
         "ZWUQ_A6745/26",
         "ZWUQ_A6746/26"
       ],
-      "notam_count": 12,
+      "notam_count": 13,
       "airways_affected": [
         "B208",
         "G343",
@@ -279,10 +281,10 @@
         "lat": 31.2519,
         "type": "spaceport"
       },
-      "inferred_azimuth_deg": 292.9,
+      "inferred_azimuth_deg": 293.4,
       "azimuth_spread_deg": 27.2,
       "matched_launch": null,
-      "summary_zh": "多個情報區 (RKRR、ZBPE、ZLHW、ZWUQ) 於相近時段同步發布航路關閉或空域封控；受影響航路：B208, G343, W199, W28, W32, W64, W69, Y1；涵蓋 12 筆 NOTAM。",
+      "summary_zh": "多個情報區 (RKRR、ZBPE、ZLHW、ZWUQ) 於相近時段同步發布航路關閉或空域封控；受影響航路：B208, G343, W199, W28, W32, W64, W69, Y1；涵蓋 13 筆 NOTAM。",
       "trajectory_line": {
         "type": "LineString",
         "coordinates": [
@@ -297,6 +299,10 @@
           [
             112.01667,
             42.52833
+          ],
+          [
+            104.43991,
+            38.91607
           ],
           [
             104.43991,
@@ -333,6 +339,57 @@
           [
             88.77355,
             39.14138
+          ]
+        ]
+      }
+    },
+    {
+      "event_id": "EVT-20261229-D20E26",
+      "inferred_type": "COORDINATED_AIRSPACE_CLOSURE",
+      "inferred_type_label": "🛫 協同航路關閉/空域封控",
+      "confidence": "medium",
+      "window_start_utc": "2026-12-29T22:00:00Z",
+      "window_end_utc": "2026-12-30T13:30:00Z",
+      "notam_ids": [
+        "E6040/26",
+        "P6586/26"
+      ],
+      "feature_ids": [
+        "RJJJ_P6586/26",
+        "RKRR_E6040/26"
+      ],
+      "notam_count": 2,
+      "airways_affected": [],
+      "firs_affected": [
+        "RJJJ",
+        "RKRR"
+      ],
+      "candidate_launch_site": {
+        "id": "jiuquan",
+        "name": "Jiuquan Satellite Launch Center",
+        "name_zh": "酒泉衛星發射中心",
+        "lon": 100.2983,
+        "lat": 40.9606,
+        "type": "spaceport"
+      },
+      "inferred_azimuth_deg": 96.8,
+      "azimuth_spread_deg": 1.7,
+      "matched_launch": null,
+      "summary_zh": "多個情報區 (RJJJ、RKRR) 於相近時段同步發布航路關閉或空域封控；涵蓋 2 筆 NOTAM。",
+      "trajectory_line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2983,
+            40.9606
+          ],
+          [
+            125.14525,
+            36.12484
+          ],
+          [
+            132.05,
+            32.81667
           ]
         ]
       }
