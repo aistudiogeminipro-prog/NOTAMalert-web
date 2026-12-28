@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:03:39Z",
+  "generated_at": "2026-12-28T18:59:05Z",
   "event_count": 4,
   "events": [
     {
@@ -61,7 +61,7 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
         "distance_to_inferred_site_km": 455.4
       },
       "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07」；受影響航路：G470, W112, W187, W191, W192；涵蓋 5 筆 NOTAM。",
@@ -344,52 +344,209 @@
       }
     },
     {
-      "event_id": "EVT-20261229-D20E26",
-      "inferred_type": "COORDINATED_AIRSPACE_CLOSURE",
-      "inferred_type_label": "🛫 協同航路關閉/空域封控",
+      "event_id": "EVT-20261229-4B0B32",
+      "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
+      "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
-      "window_start_utc": "2026-12-29T22:00:00Z",
-      "window_end_utc": "2026-12-30T13:30:00Z",
+      "window_start_utc": "2026-12-29T00:00:00Z",
+      "window_end_utc": "2027-01-31T02:00:00Z",
       "notam_ids": [
+        "A4588/26",
+        "A4597/26",
+        "A6711/26",
+        "A6751/26",
+        "A6752/26",
+        "A6753/26",
+        "A6754/26",
+        "A6755/26",
+        "A6756/26",
+        "A6757/26",
+        "A6759/26",
+        "A6760/26",
+        "A6761/26",
+        "B6826/26",
+        "D3902/26",
+        "D3905/26",
+        "D3906/26",
+        "D3910/26",
+        "D3911/26",
+        "D3912/26",
+        "D3913/26",
+        "D3914/26",
+        "D3920/26",
+        "D3921/26",
+        "D3922/26",
+        "D3924/26",
         "E6040/26",
+        "E6046/26",
         "P6586/26"
       ],
       "feature_ids": [
+        "RCAA_A4588/26",
+        "RCAA_A4597/26",
         "RJJJ_P6586/26",
-        "RKRR_E6040/26"
+        "RKRR_D3902/26",
+        "RKRR_D3905/26",
+        "RKRR_D3906/26",
+        "RKRR_D3910/26",
+        "RKRR_D3911/26",
+        "RKRR_D3912/26",
+        "RKRR_D3913/26",
+        "RKRR_D3914/26",
+        "RKRR_D3920/26",
+        "RKRR_D3921/26",
+        "RKRR_D3922/26",
+        "RKRR_D3924/26",
+        "RKRR_E6040/26",
+        "RKRR_E6046/26",
+        "RPHI_B6826/26",
+        "ZBPE_A6751/26",
+        "ZBPE_A6752/26",
+        "ZGZU_A6754/26",
+        "ZGZU_A6755/26",
+        "ZGZU_A6756/26",
+        "ZSHA_A6711/26",
+        "ZSHA_A6753/26",
+        "ZWUQ_A6757/26",
+        "ZWUQ_A6759/26",
+        "ZWUQ_A6760/26",
+        "ZWUQ_A6761/26"
       ],
-      "notam_count": 2,
-      "airways_affected": [],
+      "notam_count": 29,
+      "airways_affected": [
+        "A599",
+        "B208",
+        "G343",
+        "G581",
+        "G586",
+        "G588",
+        "R339",
+        "V147",
+        "W169",
+        "W186",
+        "W191",
+        "W192",
+        "W28",
+        "W32",
+        "W64",
+        "W69"
+      ],
       "firs_affected": [
+        "RCAA",
         "RJJJ",
-        "RKRR"
+        "RKRR",
+        "RPHI",
+        "ZBPE",
+        "ZGZU",
+        "ZSHA",
+        "ZWUQ"
       ],
       "candidate_launch_site": {
-        "id": "jiuquan",
-        "name": "Jiuquan Satellite Launch Center",
-        "name_zh": "酒泉衛星發射中心",
-        "lon": 100.2983,
-        "lat": 40.9606,
-        "type": "spaceport"
+        "id": "korla",
+        "name": "Korla / Lop Nur Test Corridor",
+        "name_zh": "新疆庫爾勒/西北測評空域",
+        "lon": 86.15,
+        "lat": 41.73,
+        "type": "test_range"
       },
-      "inferred_azimuth_deg": 96.8,
-      "azimuth_spread_deg": 1.7,
+      "inferred_azimuth_deg": 89.7,
+      "azimuth_spread_deg": 30.6,
       "matched_launch": null,
-      "summary_zh": "多個情報區 (RJJJ、RKRR) 於相近時段同步發布航路關閉或空域封控；涵蓋 2 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：新疆庫爾勒/西北測評空域）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 29 筆 NOTAM。",
       "trajectory_line": {
         "type": "LineString",
         "coordinates": [
           [
-            100.2983,
-            40.9606
+            86.15,
+            41.73
+          ],
+          [
+            92.01611,
+            40.69042
+          ],
+          [
+            92.38043,
+            40.76008
+          ],
+          [
+            112.01667,
+            42.52833
+          ],
+          [
+            121.93333,
+            30.9
           ],
           [
             125.14525,
             36.12484
           ],
           [
+            125.25,
+            35.8
+          ],
+          [
+            125.93333,
+            37.0
+          ],
+          [
+            126.2,
+            37.36667
+          ],
+          [
+            126.06667,
+            36.48333
+          ],
+          [
+            126.1,
+            36.53333
+          ],
+          [
+            126.16667,
+            36.56667
+          ],
+          [
+            126.21667,
+            36.61667
+          ],
+          [
+            126.08333,
+            35.88333
+          ],
+          [
+            126.91667,
+            37.5
+          ],
+          [
+            126.55,
+            36.21667
+          ],
+          [
+            120.65,
+            25.03333
+          ],
+          [
+            128.36667,
+            34.08333
+          ],
+          [
+            130.23333,
+            36.41667
+          ],
+          [
+            130.45,
+            36.38333
+          ],
+          [
+            122.88924,
+            23.25516
+          ],
+          [
             132.05,
             32.81667
+          ],
+          [
+            117.32802,
+            14.59933
           ]
         ]
       }
