@@ -1,34 +1,31 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-28T18:59:07Z",
-  "last_checked_at": "2026-12-28T18:59:07Z",
+  "generated_at": "2026-12-29T12:21:21Z",
+  "last_checked_at": "2026-12-29T12:21:21Z",
   "min_score_threshold": 6,
   "expire_grace_hours": 0,
-  "total_count": 33,
-  "mapped_count": 26,
-  "unmapped_count": 7,
-  "airway_closure_count": 13,
+  "total_count": 51,
+  "mapped_count": 51,
+  "unmapped_count": 0,
+  "airway_closure_count": 3,
   "event_cluster_count": 1,
   "counts_by_threat_level": {
     "P1": 0,
-    "P2": 18,
-    "P3": 15,
+    "P2": 9,
+    "P3": 42,
     "P4": 0
   },
   "counts_by_category": {
-    "AIRWAY_CLOSURE": 13,
-    "MILITARY_EXERCISE": 5,
-    "RESTRICTED_AIRSPACE": 15
+    "AIRWAY_CLOSURE": 3,
+    "MILITARY_EXERCISE": 6,
+    "RESTRICTED_AIRSPACE": 42
   },
   "active_firs": [
     "RCAA",
     "RJJJ",
     "RKRR",
     "RPHI",
-    "ZBPE",
-    "ZGZU",
-    "ZSHA",
-    "ZWUQ"
+    "ZSHA"
   ],
   "firs_catalog": {
     "RCAA": "台北飛航情報區",
@@ -64,8 +61,8 @@
     {
       "month": "2026-12",
       "file": "2026-12.geojson",
-      "count": 29,
-      "updated_at": "2026-12-28T18:59:07Z"
+      "count": 42,
+      "updated_at": "2026-12-29T12:21:21Z"
     }
   ]
 }

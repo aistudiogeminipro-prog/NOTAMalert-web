@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:59:51Z",
+  "generated_at": "2026-12-29T12:21:20Z",
   "event_count": 4,
   "events": [
     {
@@ -61,7 +61,7 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
         "distance_to_inferred_site_km": 455.4
       },
       "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07」；受影響航路：G470, W112, W187, W191, W192；涵蓋 5 筆 NOTAM。",
@@ -344,7 +344,7 @@
       }
     },
     {
-      "event_id": "EVT-20261229-999902",
+      "event_id": "EVT-20261229-7A9075",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
       "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
@@ -403,6 +403,12 @@
         "E6052/26",
         "E6053/26",
         "E6065/26",
+        "E6111/26",
+        "E6112/26",
+        "E6113/26",
+        "E6114/26",
+        "E6115/26",
+        "E6116/26",
         "P6586/26",
         "P6588/26"
       ],
@@ -447,6 +453,12 @@
         "RKRR_E6052/26",
         "RKRR_E6053/26",
         "RKRR_E6065/26",
+        "RKRR_E6111/26",
+        "RKRR_E6112/26",
+        "RKRR_E6113/26",
+        "RKRR_E6114/26",
+        "RKRR_E6115/26",
+        "RKRR_E6116/26",
         "RPHI_B6826/26",
         "ZBPE_A6751/26",
         "ZBPE_A6752/26",
@@ -462,7 +474,7 @@
         "ZWUQ_A6761/26",
         "ZWUQ_A6762/26"
       ],
-      "notam_count": 54,
+      "notam_count": 60,
       "airways_affected": [
         "A599",
         "B208",
@@ -495,7 +507,7 @@
       "inferred_azimuth_deg": null,
       "azimuth_spread_deg": null,
       "matched_launch": null,
-      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 54 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 60 筆 NOTAM。",
       "trajectory_line": null
     }
   ]
