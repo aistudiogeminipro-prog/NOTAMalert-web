@@ -2,26 +2,27 @@
   "type": "FeatureCollection",
   "schema_version": "1.1.0",
   "metadata": {
-    "generated_at": "2026-12-30T06:01:38Z",
+    "generated_at": "2026-12-30T16:03:15Z",
     "min_score_threshold": 6,
     "expire_grace_hours": 0,
-    "total_count": 44,
-    "mapped_count": 35,
+    "total_count": 47,
+    "mapped_count": 38,
     "unmapped_count": 9,
-    "airway_closure_count": 35,
-    "event_cluster_count": 6,
+    "airway_closure_count": 37,
+    "event_cluster_count": 7,
     "counts_by_threat_level": {
       "P1": 0,
-      "P2": 35,
-      "P3": 9,
+      "P2": 37,
+      "P3": 10,
       "P4": 0
     },
     "counts_by_category": {
-      "AIRWAY_CLOSURE": 35,
-      "RESTRICTED_AIRSPACE": 9
+      "AIRWAY_CLOSURE": 37,
+      "RESTRICTED_AIRSPACE": 10
     },
     "active_firs": [
       "RCAA",
+      "RJJJ",
       "RKRR",
       "ZBPE",
       "ZGZU",
@@ -31,6 +32,342 @@
     ]
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "RKRR_D3930/26",
+      "bbox": [
+        126.58077,
+        37.23351,
+        127.25257,
+        37.76649
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.25257,
+              37.5
+            ],
+            [
+              127.25095,
+              37.52612
+            ],
+            [
+              127.24611,
+              37.55199
+            ],
+            [
+              127.2381,
+              37.57736
+            ],
+            [
+              127.227,
+              37.60198
+            ],
+            [
+              127.2129,
+              37.62562
+            ],
+            [
+              127.19596,
+              37.64805
+            ],
+            [
+              127.17632,
+              37.66906
+            ],
+            [
+              127.15418,
+              37.68843
+            ],
+            [
+              127.12976,
+              37.706
+            ],
+            [
+              127.10328,
+              37.72158
+            ],
+            [
+              127.07501,
+              37.73502
+            ],
+            [
+              127.04521,
+              37.7462
+            ],
+            [
+              127.01417,
+              37.75501
+            ],
+            [
+              126.9822,
+              37.76137
+            ],
+            [
+              126.94959,
+              37.7652
+            ],
+            [
+              126.91667,
+              37.76649
+            ],
+            [
+              126.88374,
+              37.7652
+            ],
+            [
+              126.85114,
+              37.76137
+            ],
+            [
+              126.81916,
+              37.75501
+            ],
+            [
+              126.78812,
+              37.7462
+            ],
+            [
+              126.75832,
+              37.73502
+            ],
+            [
+              126.73005,
+              37.72158
+            ],
+            [
+              126.70357,
+              37.706
+            ],
+            [
+              126.67915,
+              37.68843
+            ],
+            [
+              126.65701,
+              37.66906
+            ],
+            [
+              126.63738,
+              37.64805
+            ],
+            [
+              126.62043,
+              37.62562
+            ],
+            [
+              126.60634,
+              37.60198
+            ],
+            [
+              126.59523,
+              37.57736
+            ],
+            [
+              126.58722,
+              37.55199
+            ],
+            [
+              126.58238,
+              37.52612
+            ],
+            [
+              126.58077,
+              37.5
+            ],
+            [
+              126.58238,
+              37.47388
+            ],
+            [
+              126.58722,
+              37.44801
+            ],
+            [
+              126.59523,
+              37.42264
+            ],
+            [
+              126.60634,
+              37.39802
+            ],
+            [
+              126.62043,
+              37.37438
+            ],
+            [
+              126.63738,
+              37.35195
+            ],
+            [
+              126.65701,
+              37.33094
+            ],
+            [
+              126.67915,
+              37.31157
+            ],
+            [
+              126.70357,
+              37.294
+            ],
+            [
+              126.73005,
+              37.27842
+            ],
+            [
+              126.75832,
+              37.26498
+            ],
+            [
+              126.78812,
+              37.2538
+            ],
+            [
+              126.81916,
+              37.24499
+            ],
+            [
+              126.85114,
+              37.23863
+            ],
+            [
+              126.88374,
+              37.2348
+            ],
+            [
+              126.91667,
+              37.23351
+            ],
+            [
+              126.94959,
+              37.2348
+            ],
+            [
+              126.9822,
+              37.23863
+            ],
+            [
+              127.01417,
+              37.24499
+            ],
+            [
+              127.04521,
+              37.2538
+            ],
+            [
+              127.07501,
+              37.26498
+            ],
+            [
+              127.10328,
+              37.27842
+            ],
+            [
+              127.12976,
+              37.294
+            ],
+            [
+              127.15418,
+              37.31157
+            ],
+            [
+              127.17632,
+              37.33094
+            ],
+            [
+              127.19596,
+              37.35195
+            ],
+            [
+              127.2129,
+              37.37438
+            ],
+            [
+              127.227,
+              37.39802
+            ],
+            [
+              127.2381,
+              37.42264
+            ],
+            [
+              127.24611,
+              37.44801
+            ],
+            [
+              127.25095,
+              37.47388
+            ],
+            [
+              127.25257,
+              37.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "RKRR_D3930/26",
+        "notam_id": "D3930/26",
+        "location": "RKRR",
+        "region_name": "韓國仁川飛航情報區 (黃海/朝鮮海峽)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "RKRR/QRPCA/IV/NBO/W/000/999/3730N12655E016",
+        "q_code": "QRPCA",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-29T22:14:00Z",
+        "start_time_utc": "2026-12-30T05:40:00Z",
+        "end_time_utc": "2026-12-30T07:05:00Z",
+        "issue_time_tw": "2026/12/30 06:14 (UTC+8)",
+        "start_time_tw": "2026/12/30 13:40 (UTC+8)",
+        "end_time_tw": "2026/12/30 15:05 (UTC+8)",
+        "duration_days": 0.06,
+        "duration_hours": 1.42,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "SFC",
+        "upper_limit": "UNL",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 99999
+        },
+        "has_geometry": true,
+        "geometry_source": "q_circle",
+        "centroid": [
+          126.91667,
+          37.5
+        ],
+        "spatial_metrics": {
+          "area_km2": 2760.26,
+          "length_km": null,
+          "bearing_deg": 273.0
+        },
+        "airway_names": [],
+        "airway_closures": [],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-5FA822",
+        "description": "TEMPO PROHIBITED AREA ACT AS FLW: 1. AREA : A CIRCLE RADIUS 3NM CENTERED ON 372940N1265527E2. BUFFER ZONE : TEMPO BUFFER ZONE FM OUTSIDE OF PROHIBITED AREA TO                  12NM3. RMK :    - EXC SKED CIV ACFT USING AWY, EMERG MISSION ACFT   - EXC INFO/SURVEILLANCE RECONNAISSANCE ACFT(TKOF AND LDG NOT AVBL)   - FOR PRE-COORDINATION AND APV FOR PASSING THROUGH OR     ENTERING BUFFER ZONE CTC ROKAF SODO AT 031-669-7020/1     OR 031-661-4471 THEN CTC MCRC/ACC ON FREQ DURING THE FLT",
+        "intel_summary": "韓國仁川飛航情報區（RKRR）於 2026 年 12 月 30 日下午將劃設臨時禁航區與緩衝區，禁止一般航空器進入。本次管制作業涵蓋地表至無限高，整體威脅評分為 8 分，顯示該空域有高度敏感的軍事或特種飛航活動，將對區域民航航路運行造成顯著干擾。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n韓國仁川飛航情報區（RKRR）於 2026 年 12 月 30 日下午將劃設臨時禁航區與緩衝區，禁止一般航空器進入。本次管制作業涵蓋地表至無限高，整體威脅評分為 8 分，顯示該空域有高度敏感的軍事或特種飛航活動，將對區域民航航路運行造成顯著干擾。\n\n• 👤 *【人 (發布/執行主體)】*：韓國空軍（ROKAF）肅島（Sodo）防空管制單位及韓國中央防空管制中心（MCRC）／區域管制中心（ACC）。\n\n• 📌 *【事 (通告本質與細節)】*：劃設臨時禁航區（半徑 3 海里，中心點 372940N 1265527E）與外圍 12 海里之臨時緩衝區。豁免對象包含使用航路之定期民航機、緊急任務機，以及情監偵（ISR）航空器（但不提供起降）。通過或進入緩衝區需提前與韓國空軍協調並在飛行中聯繫 MCRC/ACC。\n\n• ⏰ *【時 (生效時程)】*：台灣時間 2026 年 12 月 30 日 13 時 40 分至 15 時 05 分（UTC 05:40 至 07:05）。\n\n• 📍 *【地 (地理空域與要衝)】*：韓國仁川飛航情報區（黃海/朝鮮海峽），中心點座標 37°29'40\"N, 126°55'27\"E，垂直高度自地表（SFC）至無限高（UNL）。\n\n• 🛡️ *【物/防務與航務影響研判】*：此禁航區位於黃海敏感空域，極可能涉及高價值軍事演訓、試射或特殊政要專機護衛任務。雖然豁免定期民航航路班機，但周邊 12 海里緩衝區嚴格實施管制作業，過往該區航班需嚴密監控通訊頻率並遵循管制作為，以策飛航安全並避免引發區域防空識別區（ADIZ）的對峙誤判。",
+        "raw_text": "D3930/26 NOTAMN  \nQ)RKRR/QRPCA/IV/NBO/W/000/999/3730N12655E016\nA)RKRR B)2612300540 C)2612300705\nE)TEMPO PROHIBITED AREA ACT AS FLW:\n1. AREA : A CIRCLE RADIUS 3NM CENTERED ON 372940N1265527E\n2. BUFFER ZONE : TEMPO BUFFER ZONE FM OUTSIDE OF PROHIBITED AREA TO\n                 12NM\n3. RMK : \n  - EXC SKED CIV ACFT USING AWY, EMERG MISSION ACFT\n  - EXC INFO/SURVEILLANCE RECONNAISSANCE ACFT(TKOF AND LDG NOT AVBL)\n  - FOR PRE-COORDINATION AND APV FOR PASSING THROUGH OR\n    ENTERING BUFFER ZONE CTC ROKAF SODO AT 031-669-7020/1\n    OR 031-661-4471 THEN CTC MCRC/ACC ON FREQ DURING THE FLT\nF)SFC G)UNL",
+        "exported_at": "2026-12-30T06:01:36Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-30T16:03:14Z",
+        "archived_reason": "expired"
+      }
+    },
     {
       "type": "Feature",
       "id": "ZSHA_A6764/26",
@@ -1067,6 +1404,342 @@
         "exported_at": "2026-12-28T18:56:55Z",
         "telegram_sent": true,
         "archived_at": "2026-12-29T12:21:20Z",
+        "archived_reason": "expired"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RKRR_D3902/26",
+      "bbox": [
+        126.51779,
+        37.18355,
+        127.31555,
+        37.81645
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.31555,
+              37.5
+            ],
+            [
+              127.31363,
+              37.53102
+            ],
+            [
+              127.30788,
+              37.56174
+            ],
+            [
+              127.29837,
+              37.59186
+            ],
+            [
+              127.28518,
+              37.6211
+            ],
+            [
+              127.26845,
+              37.64918
+            ],
+            [
+              127.24832,
+              37.67581
+            ],
+            [
+              127.22501,
+              37.70076
+            ],
+            [
+              127.19872,
+              37.72377
+            ],
+            [
+              127.16971,
+              37.74462
+            ],
+            [
+              127.13827,
+              37.76312
+            ],
+            [
+              127.1047,
+              37.77909
+            ],
+            [
+              127.06931,
+              37.79236
+            ],
+            [
+              127.03246,
+              37.80283
+            ],
+            [
+              126.99448,
+              37.81037
+            ],
+            [
+              126.95576,
+              37.81493
+            ],
+            [
+              126.91667,
+              37.81645
+            ],
+            [
+              126.87757,
+              37.81493
+            ],
+            [
+              126.83885,
+              37.81037
+            ],
+            [
+              126.80088,
+              37.80283
+            ],
+            [
+              126.76402,
+              37.79236
+            ],
+            [
+              126.72864,
+              37.77909
+            ],
+            [
+              126.69506,
+              37.76312
+            ],
+            [
+              126.66362,
+              37.74462
+            ],
+            [
+              126.63462,
+              37.72377
+            ],
+            [
+              126.60833,
+              37.70076
+            ],
+            [
+              126.58501,
+              37.67581
+            ],
+            [
+              126.56489,
+              37.64918
+            ],
+            [
+              126.54815,
+              37.6211
+            ],
+            [
+              126.53496,
+              37.59186
+            ],
+            [
+              126.52545,
+              37.56174
+            ],
+            [
+              126.51971,
+              37.53102
+            ],
+            [
+              126.51779,
+              37.5
+            ],
+            [
+              126.51971,
+              37.46898
+            ],
+            [
+              126.52545,
+              37.43826
+            ],
+            [
+              126.53496,
+              37.40814
+            ],
+            [
+              126.54815,
+              37.3789
+            ],
+            [
+              126.56489,
+              37.35082
+            ],
+            [
+              126.58501,
+              37.32419
+            ],
+            [
+              126.60833,
+              37.29924
+            ],
+            [
+              126.63462,
+              37.27623
+            ],
+            [
+              126.66362,
+              37.25538
+            ],
+            [
+              126.69506,
+              37.23688
+            ],
+            [
+              126.72864,
+              37.22091
+            ],
+            [
+              126.76402,
+              37.20764
+            ],
+            [
+              126.80088,
+              37.19717
+            ],
+            [
+              126.83885,
+              37.18963
+            ],
+            [
+              126.87757,
+              37.18507
+            ],
+            [
+              126.91667,
+              37.18355
+            ],
+            [
+              126.95576,
+              37.18507
+            ],
+            [
+              126.99448,
+              37.18963
+            ],
+            [
+              127.03246,
+              37.19717
+            ],
+            [
+              127.06931,
+              37.20764
+            ],
+            [
+              127.1047,
+              37.22091
+            ],
+            [
+              127.13827,
+              37.23688
+            ],
+            [
+              127.16971,
+              37.25538
+            ],
+            [
+              127.19872,
+              37.27623
+            ],
+            [
+              127.22501,
+              37.29924
+            ],
+            [
+              127.24832,
+              37.32419
+            ],
+            [
+              127.26845,
+              37.35082
+            ],
+            [
+              127.28518,
+              37.3789
+            ],
+            [
+              127.29837,
+              37.40814
+            ],
+            [
+              127.30788,
+              37.43826
+            ],
+            [
+              127.31363,
+              37.46898
+            ],
+            [
+              127.31555,
+              37.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "RKRR_D3902/26",
+        "notam_id": "D3902/26",
+        "location": "RKRR",
+        "region_name": "韓國仁川飛航情報區 (黃海/朝鮮海峽)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "RKRR/QRPCA/IV/NBO/W/000/999/3730N12655E019",
+        "q_code": "QRPCA",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-28T09:31:00Z",
+        "start_time_utc": "2026-12-30T05:40:00Z",
+        "end_time_utc": "2026-12-30T07:05:00Z",
+        "issue_time_tw": "2026/12/28 17:31 (UTC+8)",
+        "start_time_tw": "2026/12/30 13:40 (UTC+8)",
+        "end_time_tw": "2026/12/30 15:05 (UTC+8)",
+        "duration_days": 0.06,
+        "duration_hours": 1.42,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "SFC",
+        "upper_limit": "UNL",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 99999
+        },
+        "has_geometry": true,
+        "geometry_source": "q_circle",
+        "centroid": [
+          126.91667,
+          37.5
+        ],
+        "spatial_metrics": {
+          "area_km2": 3892.4,
+          "length_km": null,
+          "bearing_deg": 178.2
+        },
+        "airway_names": [],
+        "airway_closures": [],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-5FA822",
+        "description": "TEMPO PROHIBITED AREA ACT AS FLW: 1. AREA : A CIRCLE RADIUS 3NM CENTERED ON 372940N1265527E2. BUFFER ZONE : TEMPO BUFFER ZONE FM OUTSIDE OF PROHIBITED AREA TO                  15NM3. RMK :   - EXC SKED CIV ACFT USING AWY, EMERG MISSION ACFT  - EXC INFO/SURVEILLANCE RECONNAISSANCE ACFT(TKOF AND LDG NOT AVBL)  - FOR PRE-COORDINATION AND APV FOR PASSING THROUGH OR    ENTERING BUFFER ZONE CTC ROKAF SODO AT 031-669-7020/1    OR 031-661-4471 THEN CTC MCRC/ACC ON FREQ DURING THE FLT",
+        "intel_summary": "韓國仁川飛航情報區（RKRR）於 2026 年 12 月 30 日下午將實施臨時禁航區與緩衝區管制作業。該空域自地表面至無限高全面封控，禁止一般航空器進入，主要影響黃海及朝鮮半島周邊空域之飛航動態，綜合威脅評分達 8 分，顯示具高度軍事防務或特種任務敏感性。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n韓國仁川飛航情報區（RKRR）於 2026 年 12 月 30 日下午將實施臨時禁航區與緩衝區管制作業。該空域自地表面至無限高全面封控，禁止一般航空器進入，主要影響黃海及朝鮮半島周邊空域之飛航動態，綜合威脅評分達 8 分，顯示具高度軍事防務或特種任務敏感性。\n\n• 👤 *【人 (發布/執行主體)】*：韓國空軍（ROKAF SODO / MCRC / ACC），相關進入緩衝區之協調由韓國空軍負責管制。\n\n• 📌 *【事 (通告本質與細節)】*：劃設臨時禁航區（PROHIBITED AREA）與緩衝區。禁航區為以指定座標為中心、半徑 3 海里之圓形區域，外圍並延伸 15 海里之緩衝區。豁免對象包含使用航路之定期民航機、緊急任務機及情監偵（ISR）航空器（起降除外），通過或進入緩衝區須事先向韓國空軍通訊並在飛行中聯繫 MCRC/ACC。\n\n• ⏰ *【時 (生效時程)】*：台灣時間 2026 年 12 月 30 日 13:40 至 15:05（UTC 12/30 05:40 至 07:05）。\n\n• 📍 *【地 (地理空域與要衝)】*：韓國仁川飛航情報區（RKRR）之黃海/朝鮮海峽空域，中心座標為 372940N1265527E，半徑 3 海里，外加 15 海里緩衝區；垂直高度限制自地表面（SFC）至無限高（UNL）。\n\n• 🛡️ *【物/防務與航務影響研判】*：此類高強度空域封控通常與朝鮮半島周邊之敏感軍事演訓、特種飛行試驗或高高空防務活動高度相關。雖然豁免定期民航航路航班，但周邊區域航班仍須嚴密監控導航警告，避免誤入臨時禁航區而引發防空攔截風險，對區域空防安全與戰術態勢具顯著影響。",
+        "raw_text": "D3902/26 NOTAMN  \nQ)RKRR/QRPCA/IV/NBO/W/000/999/3730N12655E019\nA)RKRR B)2612300540 C)2612300705\nE)TEMPO PROHIBITED AREA ACT AS FLW:\n1. AREA : A CIRCLE RADIUS 3NM CENTERED ON 372940N1265527E\n2. BUFFER ZONE : TEMPO BUFFER ZONE FM OUTSIDE OF PROHIBITED AREA TO\n                 15NM\n3. RMK : \n - EXC SKED CIV ACFT USING AWY, EMERG MISSION ACFT\n - EXC INFO/SURVEILLANCE RECONNAISSANCE ACFT(TKOF AND LDG NOT AVBL)\n - FOR PRE-COORDINATION AND APV FOR PASSING THROUGH OR\n   ENTERING BUFFER ZONE CTC ROKAF SODO AT 031-669-7020/1\n   OR 031-661-4471 THEN CTC MCRC/ACC ON FREQ DURING THE FLT\nF)SFC G)UNL",
+        "exported_at": "2026-12-28T18:55:53Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-30T16:03:14Z",
         "archived_reason": "expired"
       }
     },
@@ -6137,6 +6810,342 @@
         "exported_at": "2026-12-29T02:59:42Z",
         "telegram_sent": true,
         "archived_at": "2026-12-29T12:21:20Z",
+        "archived_reason": "expired"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RJJJ_P6586/26",
+      "bbox": [
+        128.04671,
+        29.45227,
+        136.05329,
+        36.18106
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              136.05329,
+              32.81667
+            ],
+            [
+              136.03401,
+              33.14644
+            ],
+            [
+              135.97636,
+              33.47303
+            ],
+            [
+              135.88091,
+              33.7933
+            ],
+            [
+              135.74855,
+              34.10417
+            ],
+            [
+              135.58058,
+              34.40263
+            ],
+            [
+              135.37861,
+              34.68583
+            ],
+            [
+              135.14458,
+              34.95102
+            ],
+            [
+              134.88075,
+              35.19566
+            ],
+            [
+              134.58966,
+              35.41738
+            ],
+            [
+              134.27411,
+              35.61406
+            ],
+            [
+              133.93714,
+              35.7838
+            ],
+            [
+              133.58199,
+              35.92497
+            ],
+            [
+              133.21209,
+              36.03619
+            ],
+            [
+              132.831,
+              36.11642
+            ],
+            [
+              132.44239,
+              36.16486
+            ],
+            [
+              132.05,
+              36.18106
+            ],
+            [
+              131.65761,
+              36.16486
+            ],
+            [
+              131.269,
+              36.11642
+            ],
+            [
+              130.88791,
+              36.03619
+            ],
+            [
+              130.51801,
+              35.92497
+            ],
+            [
+              130.16286,
+              35.7838
+            ],
+            [
+              129.82589,
+              35.61406
+            ],
+            [
+              129.51034,
+              35.41738
+            ],
+            [
+              129.21925,
+              35.19566
+            ],
+            [
+              128.95542,
+              34.95102
+            ],
+            [
+              128.72139,
+              34.68583
+            ],
+            [
+              128.51942,
+              34.40263
+            ],
+            [
+              128.35145,
+              34.10417
+            ],
+            [
+              128.21909,
+              33.7933
+            ],
+            [
+              128.12364,
+              33.47303
+            ],
+            [
+              128.06599,
+              33.14644
+            ],
+            [
+              128.04671,
+              32.81667
+            ],
+            [
+              128.06599,
+              32.4869
+            ],
+            [
+              128.12364,
+              32.16031
+            ],
+            [
+              128.21909,
+              31.84003
+            ],
+            [
+              128.35145,
+              31.52917
+            ],
+            [
+              128.51942,
+              31.2307
+            ],
+            [
+              128.72139,
+              30.94751
+            ],
+            [
+              128.95542,
+              30.68232
+            ],
+            [
+              129.21925,
+              30.43768
+            ],
+            [
+              129.51034,
+              30.21595
+            ],
+            [
+              129.82589,
+              30.01927
+            ],
+            [
+              130.16286,
+              29.84953
+            ],
+            [
+              130.51801,
+              29.70837
+            ],
+            [
+              130.88791,
+              29.59714
+            ],
+            [
+              131.269,
+              29.51691
+            ],
+            [
+              131.65761,
+              29.46847
+            ],
+            [
+              132.05,
+              29.45227
+            ],
+            [
+              132.44239,
+              29.46847
+            ],
+            [
+              132.831,
+              29.51691
+            ],
+            [
+              133.21209,
+              29.59714
+            ],
+            [
+              133.58199,
+              29.70837
+            ],
+            [
+              133.93714,
+              29.84953
+            ],
+            [
+              134.27411,
+              30.01927
+            ],
+            [
+              134.58966,
+              30.21595
+            ],
+            [
+              134.88075,
+              30.43768
+            ],
+            [
+              135.14458,
+              30.68232
+            ],
+            [
+              135.37861,
+              30.94751
+            ],
+            [
+              135.58058,
+              31.2307
+            ],
+            [
+              135.74855,
+              31.52917
+            ],
+            [
+              135.88091,
+              31.84003
+            ],
+            [
+              135.97636,
+              32.16031
+            ],
+            [
+              136.03401,
+              32.4869
+            ],
+            [
+              136.05329,
+              32.81667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "RJJJ_P6586/26",
+        "notam_id": "P6586/26",
+        "location": "RJJJ",
+        "region_name": "日本福岡飛航情報區 (宮古海峽/東海/沖繩周邊)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "RJJJ/QRACA/IV/NBO/W/000/999/3249N13203E202",
+        "q_code": "QRACA",
+        "eval_category": "RESTRICTED_AIRSPACE",
+        "eval_category_label": "🛡️ 第一島鏈空域管制/禁限航區",
+        "eval_score": 6,
+        "threat_level": "P3",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-28T01:16:00Z",
+        "start_time_utc": "2026-12-29T22:00:00Z",
+        "end_time_utc": "2026-12-30T13:30:00Z",
+        "issue_time_tw": "2026/12/28 09:16 (UTC+8)",
+        "start_time_tw": "2026/12/30 06:00 (UTC+8)",
+        "end_time_tw": "2026/12/30 21:30 (UTC+8)",
+        "duration_days": 0.65,
+        "duration_hours": 15.5,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "SFC",
+        "upper_limit": "UNL",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 99999
+        },
+        "has_geometry": true,
+        "geometry_source": "q_circle",
+        "centroid": [
+          132.05,
+          32.81667
+        ],
+        "spatial_metrics": {
+          "area_km2": 439959.97,
+          "length_km": null,
+          "bearing_deg": 274.7
+        },
+        "airway_names": [],
+        "airway_closures": [],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-5FA822",
+        "description": "IWAKUNI TEMPO RESERVED AIRSPACE ACT AS FLW,NAME/ID      ALT           PERIODITRA-E       SFC/FL250     2612292200/2612301330ITRA-N1      SFC/FL180     2612292200/2612301330ITRA-N2      SFC/FL600     2612292200/2612301330ITRA-N3      SFC/FL240     2612292200/2612301330ITRA-S10     SFC/FL600     2612292200/2612301330ITRA-S11     SFC/FL600     2612292200/2612301330ITRA-S12     SFC/FL600     2612292200/2612301330ITRA-S13     SFC/FL600     2612292200/2612301330ITRA-S14     SFC/FL600     2612292200/2612301330ITRA-S15     SFC/FL600     2612292200/2612301330ITRA-S16     SFC/FL600     2612292200/2612301330ITRA-S20     SFC/FL450     2612292200/2612301330ITRA-S21     SFC/FL450     2612292200/2612301330ITRA-S22     SFC/FL450     2612292200/2612301330ITRA-S23     SFC/FL450     2612292200/2612301330ITRA-S24     SFC/FL450     2612292200/2612301330ITRA-S25     SFC/FL450     2612292200/2612301330ITRA-S30     SFC/FL250     2612292200/2612301330ITRA-S31     SFC/FL250     2612292200/2612301330ITRA-S32     SFC/FL250     2612292200/2612301330ITRA-S33     SFC/FL250     2612292200/2612301330RMK: REF AIP SUP 023/26",
+        "intel_summary": "日本岩國基地周邊與福岡飛航情報區（沖繩/東海海域）將於 2026 年 12 月 30 日 06:00 至 21:30（UTC+8）大範圍劃設多達 20 處「ITRA」臨時保留空域，高度涵蓋地表至最高 FL600。此舉顯示美軍或日本自衛隊將進行大規模高強度海空戰術演訓，整體威脅評分為 6/10，將對區域民航航路規劃與戰術空域管制作出顯著影響。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n日本岩國基地周邊與福岡飛航情報區（沖繩/東海海域）將於 2026 年 12 月 30 日 06:00 至 21:30（UTC+8）大範圍劃設多達 20 處「ITRA」臨時保留空域，高度涵蓋地表至最高 FL600。此舉顯示美軍或日本自衛隊將進行大規模高強度海空戰術演訓，整體威脅評分為 6/10，將對區域民航航路規劃與戰術空域管制作出顯著影響。\n\n• 👤 *【人 (發布/執行主體)】*：日本福岡飛航情報區（RJJJ）及岩國（IWAKUNI）美軍/日本自衛隊聯合航空管制與防務單位。\n\n• 📌 *【事 (通告本質與細節)】*：發布大規模「ITRA」（Iwakuni Temporary Reserved Airspace，岩國臨時保留空域）劃設公告，涵蓋 E、N1-N3、S10-S16、S20-S25、S30-S33 等共 20 個子區域，提供軍機進行跨高度層的大規模戰術訓練或試飛任務，參照 AIP SUP 023/26。\n\n• ⏰ *【時 (生效時程)】*：台灣時間（UTC+8）2026 年 12 月 30 日 06:00 起至 2026 年 12 月 30 日 21:30 止（UTC 時間：12/29 22:00 至 12/30 13:30）。\n\n• 📍 *【地 (地理空域與要衝)】*：日本福岡飛航情報區（RJJJ）轄區、岩國基地周邊及東海/沖繩周邊空域。垂直高度極為廣泛，依各子區不同自地表（SFC）分別延伸至 FL180、FL240、FL250、FL450 及最高 FL600（約 18,300 公尺）。\n\n• 🛡️ *【物/防務與航務影響研判】*：由於多個區段高度達 FL600 且涵蓋面廣，將強烈衝擊橫跨東海與第一島鏈的高空國際航路，航班需預先繞飛；在防務層面上，此等規模的臨時保留空域常伴隨美日同盟的大規模兵力投射或匿蹤戰機跨海戰術演訓，需高度警戒其區域海空動態。",
+        "raw_text": "P6586/26 NOTAMN\nQ)RJJJ/QRACA/IV/NBO/W/000/999/3249N13203E202\nA)RJJJ B)2612292200 C)2612301330\nE)IWAKUNI TEMPO RESERVED AIRSPACE ACT AS FLW,\nNAME/ID      ALT           PERIOD\nITRA-E       SFC/FL250     2612292200/2612301330\nITRA-N1      SFC/FL180     2612292200/2612301330\nITRA-N2      SFC/FL600     2612292200/2612301330\nITRA-N3      SFC/FL240     2612292200/2612301330\nITRA-S10     SFC/FL600     2612292200/2612301330\nITRA-S11     SFC/FL600     2612292200/2612301330\nITRA-S12     SFC/FL600     2612292200/2612301330\nITRA-S13     SFC/FL600     2612292200/2612301330\nITRA-S14     SFC/FL600     2612292200/2612301330\nITRA-S15     SFC/FL600     2612292200/2612301330\nITRA-S16     SFC/FL600     2612292200/2612301330\nITRA-S20     SFC/FL450     2612292200/2612301330\nITRA-S21     SFC/FL450     2612292200/2612301330\nITRA-S22     SFC/FL450     2612292200/2612301330\nITRA-S23     SFC/FL450     2612292200/2612301330\nITRA-S24     SFC/FL450     2612292200/2612301330\nITRA-S25     SFC/FL450     2612292200/2612301330\nITRA-S30     SFC/FL250     2612292200/2612301330\nITRA-S31     SFC/FL250     2612292200/2612301330\nITRA-S32     SFC/FL250     2612292200/2612301330\nITRA-S33     SFC/FL250     2612292200/2612301330\nRMK: REF AIP SUP 023/26",
+        "exported_at": "2026-12-28T06:03:38Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-30T16:03:14Z",
         "archived_reason": "expired"
       }
     },
