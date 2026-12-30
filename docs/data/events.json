@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:10:38Z",
+  "generated_at": "2026-12-30T06:01:37Z",
   "event_count": 4,
   "events": [
     {
@@ -39,11 +39,11 @@
         "id": "haiyang",
         "name": "Oriental Spaceport (Haiyang)",
         "name_zh": "山東海陽東方航天港",
-        "lon": 121.21,
-        "lat": 36.68,
+        "lon": 121.2383,
+        "lat": 36.6722,
         "type": "sea_launch"
       },
-      "inferred_azimuth_deg": 287.4,
+      "inferred_azimuth_deg": 287.5,
       "azimuth_spread_deg": 6.0,
       "matched_launch": {
         "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -69,8 +69,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            121.21,
-            36.68
+            121.2383,
+            36.6722
           ],
           [
             93.91664,
@@ -344,7 +344,7 @@
       }
     },
     {
-      "event_id": "EVT-20261229-E479E8",
+      "event_id": "EVT-20261229-5FA822",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
       "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
@@ -394,6 +394,7 @@
         "D3926/26",
         "D3927/26",
         "D3928/26",
+        "D3930/26",
         "E6040/26",
         "E6046/26",
         "E6047/26",
@@ -444,6 +445,7 @@
         "RKRR_D3926/26",
         "RKRR_D3927/26",
         "RKRR_D3928/26",
+        "RKRR_D3930/26",
         "RKRR_E6040/26",
         "RKRR_E6046/26",
         "RKRR_E6047/26",
@@ -476,7 +478,7 @@
         "ZWUQ_A6761/26",
         "ZWUQ_A6762/26"
       ],
-      "notam_count": 61,
+      "notam_count": 62,
       "airways_affected": [
         "A599",
         "B208",
@@ -509,7 +511,7 @@
       "inferred_azimuth_deg": null,
       "azimuth_spread_deg": null,
       "matched_launch": null,
-      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 61 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 62 筆 NOTAM。",
       "trajectory_line": null
     }
   ]

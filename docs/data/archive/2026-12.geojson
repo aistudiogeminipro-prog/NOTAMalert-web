@@ -2,23 +2,23 @@
   "type": "FeatureCollection",
   "schema_version": "1.1.0",
   "metadata": {
-    "generated_at": "2026-12-29T12:21:21Z",
+    "generated_at": "2026-12-30T06:01:38Z",
     "min_score_threshold": 6,
     "expire_grace_hours": 0,
-    "total_count": 42,
-    "mapped_count": 34,
-    "unmapped_count": 8,
-    "airway_closure_count": 34,
-    "event_cluster_count": 5,
+    "total_count": 44,
+    "mapped_count": 35,
+    "unmapped_count": 9,
+    "airway_closure_count": 35,
+    "event_cluster_count": 6,
     "counts_by_threat_level": {
       "P1": 0,
-      "P2": 34,
-      "P3": 8,
+      "P2": 35,
+      "P3": 9,
       "P4": 0
     },
     "counts_by_category": {
-      "AIRWAY_CLOSURE": 34,
-      "RESTRICTED_AIRSPACE": 8
+      "AIRWAY_CLOSURE": 35,
+      "RESTRICTED_AIRSPACE": 9
     },
     "active_firs": [
       "RCAA",
@@ -31,6 +31,91 @@
     ]
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "ZSHA_A6764/26",
+      "bbox": null,
+      "geometry": null,
+      "properties": {
+        "feature_id": "ZSHA_A6764/26",
+        "notam_id": "A6764/26",
+        "location": "ZSHA",
+        "region_name": "上海飛航情報區 (東海沿海要衝)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "ZSHA/QARXX/IV/NBO/E/000/999/",
+        "q_code": "QARXX",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-29T13:36:00Z",
+        "start_time_utc": "2026-12-30T03:30:00Z",
+        "end_time_utc": "2026-12-30T05:10:00Z",
+        "issue_time_tw": "2026/12/29 21:36 (UTC+8)",
+        "start_time_tw": "2026/12/30 11:30 (UTC+8)",
+        "end_time_tw": "2026/12/30 13:10 (UTC+8)",
+        "duration_days": 0.07,
+        "duration_hours": 1.67,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "SFC",
+        "upper_limit": "UNL",
+        "altitude_ft": {
+          "lower": 0,
+          "upper": 99999
+        },
+        "has_geometry": false,
+        "geometry_source": "none",
+        "centroid": null,
+        "spatial_metrics": {
+          "area_km2": null,
+          "length_km": null,
+          "bearing_deg": null
+        },
+        "airway_names": [
+          "A599"
+        ],
+        "airway_closures": [
+          {
+            "airway": "A599",
+            "from_fix": "PLT",
+            "to_fix": "SHR",
+            "waypoints": [],
+            "waypoint_coords": [],
+            "resolved": false,
+            "resolution_method": "unresolved",
+            "length_km": null
+          },
+          {
+            "airway": "A599",
+            "from_fix": "PLT",
+            "to_fix": "SHR",
+            "waypoints": [],
+            "waypoint_coords": [],
+            "resolved": false,
+            "resolution_method": "unresolved",
+            "length_km": null
+          }
+        ],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-E479E8",
+        "description": "1.FLW SEGMENT OF ATS RTE TEMPORARY CLSD:  A599: PANLONG VOR'PLT'- SHANGRAO VOR'SHR'. 2.FLIGHT ROUTES TEMPORARY ADJUSTED AS FLW,DIVERSION FLW ATC  INSTRUCTION,FPL FOR RELATED SCHEDULE FLIGHT ACCORDING TO ORIGINAL  PLAN: A599: PANLONG VOR'PLT'- SHANGRAO VOR'SHR' ADJUST TO PANLONG VOR  'PLT'-V171- SHANGRAO VOR 'SHR',AND VICE VERSA.",
+        "intel_summary": "上海飛航情報區於 2026 年 12 月 30 日上午 11 時 30 分至下午 1 時 10 分（台灣時間），實施東海沿海要衝之 A599 航路（盤龍至上饒段）臨時關閉與分流管制，航班須改走 V171 備用航路。此舉顯示該空域有高優先級之軍事或特種飛航活動介入，整體威脅評分為 8 分的高風險狀態。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n上海飛航情報區於 2026 年 12 月 30 日上午 11 時 30 分至下午 1 時 10 分（台灣時間），實施東海沿海要衝之 A599 航路（盤龍至上饒段）臨時關閉與分流管制，航班須改走 V171 備用航路。此舉顯示該空域有高優先級之軍事或特種飛航活動介入，整體威脅評分為 8 分的高風險狀態。\n\n• 👤 *【人 (發布/執行主體)】*：上海飛航情報區（ZSHA）空管當局與相關軍事/航空管制單位。\n\n• 📌 *【事 (通告本質與細節)】*：實施航路暫時關閉與導航分流。具體關閉 A599 航路之盤龍 VOR (PLT) 至上饒 VOR (SHR) 區段；受影響航班須依空管（ATC）指示改道，改經 PANLONG VOR 'PLT'-V171-SHANGRAO VOR 'SHR' 航路雙向運行，原計畫飛行計畫（FPL）維持基本架構但須配合動態引導。\n\n• ⏰ *【時 (生效時程)】*：台灣時間 2026 年 12 月 30 日 11:30 至 13:10（UTC 時間：2026/12/30 03:30 至 05:10）。\n\n• 📍 *【地 (地理空域與要衝)】*：上海飛航情報區（ZSHA）之東海沿海要衝空域，垂直高度限制自地平面（SFC）至無限高（UNL）。\n\n• 🛡️ *【物/防務與航務影響研判】*：該時段內 A599 幹道關閉將迫使華東往返內陸或沿海之民航航班大規模向 V171 備用航路分流，可能造成區域航班延誤。從高度層無上限與東海戰略要衝之地理特性研判，極高度可能涉及解放軍海空軍在東海方向的大規模實兵演訓、導彈試射或特殊空中載具活動，對第一島鏈防務態勢與區域航管安全構成顯著壓力。",
+        "raw_text": "A6764/26 NOTAMN\nQ)ZSHA/QARXX/IV/NBO/E/000/999/\nA)ZSHA B)2612300330 C)2612300510 \nE) 1.FLW SEGMENT OF ATS RTE TEMPORARY CLSD: \nA599: PANLONG VOR'PLT'- SHANGRAO VOR'SHR'.\n2.FLIGHT ROUTES TEMPORARY ADJUSTED AS FLW,DIVERSION FLW ATC \nINSTRUCTION,FPL FOR RELATED SCHEDULE FLIGHT ACCORDING TO ORIGINAL \nPLAN:\nA599: PANLONG VOR'PLT'- SHANGRAO VOR'SHR' ADJUST TO PANLONG VOR \n'PLT'-V171- SHANGRAO VOR 'SHR',AND VICE VERSA.",
+        "exported_at": "2026-12-29T22:10:37Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-30T06:01:37Z",
+        "archived_reason": "expired"
+      }
+    },
     {
       "type": "Feature",
       "id": "ZWUQ_A6761/26",
@@ -6344,6 +6429,102 @@
         "exported_at": "2026-12-27T15:17:45Z",
         "telegram_sent": true,
         "archived_at": "2026-12-28T06:03:39Z",
+        "archived_reason": "expired"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RKRR_E6040/26",
+      "bbox": [
+        124.68861,
+        35.66667,
+        125.60194,
+        36.58333
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.68861,
+              36.58278
+            ],
+            [
+              124.69028,
+              35.66667
+            ],
+            [
+              125.60194,
+              35.66667
+            ],
+            [
+              125.6,
+              36.58333
+            ],
+            [
+              124.68861,
+              36.58278
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "RKRR_E6040/26",
+        "notam_id": "E6040/26",
+        "location": "RKRR",
+        "region_name": "韓國仁川飛航情報區 (黃海/朝鮮海峽)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "RKRR/QRTCA/IV/BO/W/140/250/3607N12509E037",
+        "q_code": "QRTCA",
+        "eval_category": "RESTRICTED_AIRSPACE",
+        "eval_category_label": "🛡️ 第一島鏈空域管制/禁限航區",
+        "eval_score": 6,
+        "threat_level": "P3",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-27T14:03:00Z",
+        "start_time_utc": "2026-12-30T00:00:00Z",
+        "end_time_utc": "2026-12-30T03:00:00Z",
+        "issue_time_tw": "2026/12/27 22:03 (UTC+8)",
+        "start_time_tw": "2026/12/30 08:00 (UTC+8)",
+        "end_time_tw": "2026/12/30 11:00 (UTC+8)",
+        "duration_days": 0.12,
+        "duration_hours": 3.0,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "FL140",
+        "upper_limit": "FL250",
+        "altitude_ft": {
+          "lower": 14000,
+          "upper": 25000
+        },
+        "has_geometry": true,
+        "geometry_source": "e_polygon",
+        "centroid": [
+          125.14525,
+          36.12484
+        ],
+        "spatial_metrics": {
+          "area_km2": 8361.11,
+          "length_km": null,
+          "bearing_deg": 359.9
+        },
+        "airway_names": [],
+        "airway_closures": [],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-E479E8",
+        "description": "TEMPO RESTRICTED AREA ACT AS FLWAREA BOUNDED BY THE FOLLOWING363458N1244119E-363500N1253600E-354000N1253607E-354000N1244125E-363458N1244119E",
+        "intel_summary": "韓國仁川飛航情報區（黃海空域）將於 2026 年 12 月 30 日上午 08:00 至 11:00（台灣時間）實施臨時限航區管制，高度介於飛行高度 FL140 至 FL250 之間。此舉研判與該海域之軍事演訓或武器測試有關，整體威脅評分中等（6/10），對民航高空過境航路將造成局部干擾與改道影響。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n韓國仁川飛航情報區（黃海空域）將於 2026 年 12 月 30 日上午 08:00 至 11:00（台灣時間）實施臨時限航區管制，高度介於飛行高度 FL140 至 FL250 之間。此舉研判與該海域之軍事演訓或武器測試有關，整體威脅評分中等（6/10），對民航高空過境航路將造成局部干擾與改道影響。\n\n• 👤 *【人 (發布/執行主體)】*：韓國民航當局 / 仁川飛航情報區（RKRR）管轄之航管與防空單位。\n• 📌 *【事 (通告本質與細節)】*：發布臨時限制空域（TEMPO RESTRICTED AREA），進行特定軍事或航空活動，該區域內嚴格限制非授權航空器進入。\n• ⏰ *【時 (生效時程)】*：台灣時間 2026 年 12 月 30 日 08:00 至 11:00（共計 3 小時，國際標準時間 30日 00:00 至 03:00）。\n• 📍 *【地 (地理空域與要衝)】*：位於黃海海域（韓國仁川 FIR 西部），由 36°34'58\"N 124°41'19\"E、36°35'00\"N 125°36'00\"E、35°40'00\"N 125°36'07\"E、35°40'00\"N 124°41'25\"E 等座標點連線圍成之方型空域；垂直高度限制為飛行高度 FL140 至 FL250（約相當於 14,000 英尺至 25,000 英尺，或 4,260 公尺至 7,620 公尺）。\n• 🛡️ *【物/防務與航務影響研判】*：此一黃海空域限航區鄰近中韓海上防空識別區交界或敏感航路，可能涉及南韓軍方之實彈射擊、飛彈試射或區域聯合演訓。雖然未直接關閉主要地面機場起降，但飛經該區之中高空國際航班需提前規劃繞道，以確保飛航安全；同時也反映出黃海海域具高度戰略敏感性之海空動態。",
+        "raw_text": "E6040/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/140/250/3607N12509E037\nA)RKRR B)2612300000 C)2612300300\nE)TEMPO RESTRICTED AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n363458N1244119E-363500N1253600E-354000N1253607E-354000N1244125E-36345\n8N1244119E\nF)FL140 G)FL250",
+        "exported_at": "2026-12-27T15:17:50Z",
+        "telegram_sent": true,
+        "archived_at": "2026-12-30T06:01:37Z",
         "archived_reason": "expired"
       }
     },
