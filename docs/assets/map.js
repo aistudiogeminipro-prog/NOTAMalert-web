@@ -27,9 +27,15 @@
   };
 
   const SITE_TYPE_LABELS = {
-    spaceport: "航太發射場",
-    sea_launch: "海上發射母港",
+    spaceport: "陸基航太發射場",
+    sea_launch: "海上發射場／母港",
     test_range: "飛彈／航太測評靶場",
+  };
+
+  const SITE_STATUS_META = {
+    operational: { label: "營運中", markerClass: "", badgeClass: "site-popup-status-op", zIndexOffset: 20 },
+    under_construction: { label: "建設中", markerClass: "is-building", badgeClass: "site-popup-status-building", zIndexOffset: 10 },
+    planned: { label: "規劃評估中", markerClass: "is-planned", badgeClass: "site-popup-status-planned", zIndexOffset: 0 },
   };
 
   /* ------------------------------------------------------------------ */
@@ -988,29 +994,57 @@
       const lat = Number(site && site.lat);
       const lon = Number(site && site.lon);
       if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+      const statusKey = (site && site.status) || "operational";
+      const statusMeta = SITE_STATUS_META[statusKey] || SITE_STATUS_META.operational;
+      const siteTitle = site.name_zh || site.name || "";
       const icon = L.divIcon({
         className: "spaceport-marker-wrap",
         iconSize: [16, 16],
         iconAnchor: [8, 8],
-        html: `<span class="spaceport-diamond" title="${escapeHtml(site.name_zh || site.name || "")}"></span>`,
+        html: `<span class="spaceport-diamond ${statusMeta.markerClass}" title="${escapeHtml(`${siteTitle}（${statusMeta.label}）`)}"></span>`,
       });
-      const marker = L.marker([lat, lon], { pane: "spaceportPane", icon });
+      const marker = L.marker([lat, lon], {
+        pane: "spaceportPane",
+        icon,
+        zIndexOffset: statusMeta.zIndexOffset,
+      });
       const typeLabel = SITE_TYPE_LABELS[site.type] || site.type || "發射場";
       const az = Array.isArray(site.typical_azimuths_deg)
         ? `${site.typical_azimuths_deg[0]}° – ${site.typical_azimuths_deg[1]}°`
         : "—";
+      const padsHtml = Array.isArray(site.pads) && site.pads.length
+        ? `<div class="site-popup-section">
+             <div class="site-popup-label">發射工位／平台</div>
+             <div class="site-popup-chips">${site.pads.map((p) => `<span class="site-popup-chip">${escapeHtml(p)}</span>`).join("")}</div>
+           </div>`
+        : "";
+      const vehiclesHtml = Array.isArray(site.vehicles) && site.vehicles.length
+        ? `<div class="site-popup-section">
+             <div class="site-popup-label">主力／規劃火箭</div>
+             <div class="site-popup-chips">${site.vehicles.map((v) => `<span class="site-popup-chip site-popup-chip-rocket">${escapeHtml(v)}</span>`).join("")}</div>
+           </div>`
+        : "";
+      const verifiedHtml = site.verified_at
+        ? `<div class="site-popup-verified">查核基準：${escapeHtml(site.verified_at)}</div>`
+        : "";
       const popupHtml = `
         <div class="site-popup">
-          <div class="site-popup-badge">${escapeHtml(typeLabel)} · ${escapeHtml(site.country || "")}</div>
-          <div class="site-popup-title">${escapeHtml(site.name_zh || site.name || "")}</div>
+          <div class="site-popup-badges">
+            <span class="site-popup-badge">${escapeHtml(typeLabel)} · ${escapeHtml(site.country || "")}</span>
+            <span class="site-popup-status ${statusMeta.badgeClass}">${escapeHtml(statusMeta.label)}</span>
+          </div>
+          <div class="site-popup-title">${escapeHtml(siteTitle)}</div>
           <div class="site-popup-sub">${escapeHtml(site.name || "")}</div>
           <div class="site-popup-meta">
-            <span>座標：${lat.toFixed(3)}°N, ${lon.toFixed(3)}°E</span>
+            <span>座標：${lat.toFixed(4)}°N, ${lon.toFixed(4)}°E</span>
             <span>常見方位角：${escapeHtml(az)}</span>
           </div>
+          ${padsHtml}
+          ${vehiclesHtml}
           ${site.notes ? `<div class="site-popup-notes">${escapeHtml(site.notes)}</div>` : ""}
+          ${verifiedHtml}
         </div>`;
-      marker.bindPopup(popupHtml, { maxWidth: 280 });
+      marker.bindPopup(popupHtml, { maxWidth: 320 });
       marker.addTo(state.spaceportLayerGroup);
     }
   }

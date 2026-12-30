@@ -1,17 +1,43 @@
 {
-  "updated_at": "2026-12-25T00:00:00Z",
-  "description": "Catalog of major East Asia / Western Pacific spaceports and missile/aerospace test ranges for OSINT trajectory correlation.",
+  "updated_at": "2026-12-30T04:30:00Z",
+  "description": "Verified catalog of East Asia / Western Pacific operational, under-construction, and planned spaceports, sea-launch sites, and test ranges for OSINT trajectory correlation.",
   "sites": [
     {
       "id": "jiuquan",
       "name": "Jiuquan Satellite Launch Center",
-      "name_zh": "酒泉衛星發射中心",
+      "name_zh": "酒泉衛星發射中心（含東風商業航天創新試驗區）",
       "country": "CN",
       "type": "spaceport",
+      "status": "operational",
       "lon": 100.2983,
       "lat": 40.9606,
       "typical_azimuths_deg": [95, 195],
-      "notes": "Northwest China orbital & crewed launch center; downrange corridors cross central/southeast China or NW test ranges."
+      "pads": [
+        "LC-91 (載人)",
+        "LC-94 (國營)",
+        "LA-95A (固體)",
+        "LC-96A/96B (藍箭)",
+        "LA-120 / 天龍三號工位 (天兵)",
+        "LC-130 / LC-140 (中科宇航)",
+        "中國商火工位 (CZ-12A/12B)",
+        "智神星一號工位"
+      ],
+      "vehicles": [
+        "CZ-2F",
+        "CZ-2C/2D",
+        "CZ-4B/4C",
+        "CZ-11",
+        "CZ-12A/12B",
+        "朱雀二號/三號 (ZQ-2/2E/3)",
+        "天龍二號/三號 (TL-2/3)",
+        "力箭一號/二號",
+        "穀神星一號/二號",
+        "快舟一號甲/十一號",
+        "雙曲線一號",
+        "智神星一號"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "中國西北內陸綜合軌道與載人發射基地，鄰近整合東風商業航天創新試驗區（多座民營與國營可回收液體／固體工位）。因與 Launch Library 2 座標重合且相距主場址僅數公里，合併於酒泉點位顯示；彈道常橫跨華中／東南或西北測評空域。"
     },
     {
       "id": "taiyuan",
@@ -19,10 +45,27 @@
       "name_zh": "太原衛星發射中心",
       "country": "CN",
       "type": "spaceport",
+      "status": "operational",
       "lon": 111.6080,
       "lat": 38.8491,
       "typical_azimuths_deg": [170, 210],
-      "notes": "Primary sun-synchronous/polar launch site; southerly tracks pass near East China Sea / Taiwan Strait / South China Sea."
+      "pads": [
+        "LC-9",
+        "LC-9A",
+        "LC-16 (LC-1601)",
+        "LC-1602",
+        "機動發射陣地"
+      ],
+      "vehicles": [
+        "CZ-2C/2D",
+        "CZ-4B/4C",
+        "CZ-6",
+        "CZ-6A",
+        "CZ-6C",
+        "快舟一號甲 (KZ-1A)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "太陽同步與極地軌道主力內陸發射場（山西岢嵐），南向航道常掠過東海、台灣海峽西側及南海空域。LC-7 與開拓者發射台已退役。"
     },
     {
       "id": "xichang",
@@ -30,10 +73,24 @@
       "name_zh": "西昌衛星發射中心",
       "country": "CN",
       "type": "spaceport",
+      "status": "operational",
       "lon": 102.0266,
       "lat": 28.2460,
       "typical_azimuths_deg": [85, 145],
-      "notes": "Southwest China GEO/lunar/Beidou launch site; easterly trajectories frequently cross Fujian, Taiwan Strait, and Philippine Sea."
+      "pads": [
+        "LC-2",
+        "LC-3",
+        "機動發射陣地"
+      ],
+      "vehicles": [
+        "CZ-3A/3B/3C",
+        "CZ-2C/2D",
+        "CZ-4B/4C",
+        "CZ-11",
+        "快舟一號甲 (KZ-1A)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "中國西南地球同步軌道、北斗與深空發射基地，東向航道常飛越福建、台灣海峽與菲律賓海。註：涼山州 2026 年 4 月發布之《西部商業航天港發展規劃（2025—2035）》仍屬規劃階段，尚未建成商業發射工位。"
     },
     {
       "id": "wenchang",
@@ -41,10 +98,47 @@
       "name_zh": "文昌航太發射場",
       "country": "CN",
       "type": "spaceport",
+      "status": "operational",
       "lon": 110.9511,
       "lat": 19.6145,
       "typical_azimuths_deg": [90, 175],
-      "notes": "Hainan heavy-lift coastal launch site; downrange drop zones cover South China Sea, Luzon Strait, and Western Pacific."
+      "pads": [
+        "LC-101 (重型)",
+        "LC-201 (中型)",
+        "LC-301 (載人登月/CZ-10)"
+      ],
+      "vehicles": [
+        "CZ-5/5B",
+        "CZ-7/7A",
+        "CZ-8/8A",
+        "CZ-10/10A"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "海南重型濱海發射基地；LC-301 已於 2026 年 2 月隨夢舟飛船低空逃逸與長征十號甲試驗啟用。落區涵蓋南海、巴士海峽及西太平洋。"
+    },
+    {
+      "id": "hainan_commercial",
+      "name": "Hainan Commercial Space Launch Site (HICAL)",
+      "name_zh": "海南商業航太發射場",
+      "country": "CN",
+      "type": "spaceport",
+      "status": "operational",
+      "lon": 110.9336,
+      "lat": 19.5975,
+      "typical_azimuths_deg": [90, 185],
+      "pads": [
+        "一號工位 LCC-1",
+        "二號工位 LCC-2",
+        "三號／四號工位 (二期擴建中)"
+      ],
+      "vehicles": [
+        "CZ-8",
+        "CZ-8A",
+        "CZ-12",
+        "CZ-10B"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "獨立法人商業發射場（HICAL），位於文昌主場址西南約 2.5 公里，2024 年 11 月底投入營運；二期 LCC-3/4 液體工位擴建中，2026 年 7 月於本場完成長征十號乙網捕回收里程碑。"
     },
     {
       "id": "haiyang",
@@ -52,10 +146,205 @@
       "name_zh": "山東海陽東方航天港",
       "country": "CN",
       "type": "sea_launch",
-      "lon": 121.2100,
-      "lat": 36.6800,
+      "status": "operational",
+      "lon": 121.2383,
+      "lat": 36.6722,
       "typical_azimuths_deg": [120, 200],
-      "notes": "Yellow Sea mobile sea-launch staging port; southerly polar/SSO launches traverse East China Sea & Okinawa/Taiwan corridors."
+      "pads": [
+        "東方航天港號發射船",
+        "博潤九州號",
+        "泰瑞號",
+        "德浮15002 / 德渤3號",
+        "HOS-1 液體平台",
+        "連理島東島固定工位 (建置中)"
+      ],
+      "vehicles": [
+        "CZ-11H",
+        "捷龍三號 (SD-3)",
+        "穀神星一號海射型 (Ceres-1S)",
+        "引力一號 (Gravity-1)",
+        "力箭一號海射型 (Lijian-1)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "黃海海上發射母港，採「前港後廠」總裝出海模式，截至 2026 年底累計執行近 30 次跨黃海／東海／南海海上發射；南向極地／SSO 彈道常經東海、琉球與台灣周邊。"
+    },
+    {
+      "id": "rizhao_offshore",
+      "name": "Rizhao Offshore Launch Site & Shore Command",
+      "name_zh": "山東日照近海發射點／岸基測發控",
+      "country": "CN",
+      "type": "sea_launch",
+      "status": "operational",
+      "lon": 119.5987,
+      "lat": 35.3917,
+      "typical_azimuths_deg": [120, 200],
+      "pads": [
+        "日照海龍灣外海機動發射點",
+        "日照經開區岸基測發控中心"
+      ],
+      "vehicles": [
+        "穀神星一號海射型 (Ceres-1S)",
+        "CZ-11H",
+        "捷龍三號 (SD-3)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "依中國海事局「魯航警 906/26」實測點位（35°23.50'N, 119°35.92'E）標定；2024–2026 年多次執行近海發射，並由日照經開區岸基測發控中心協同指揮。"
+    },
+    {
+      "id": "east_china_sea_offshore",
+      "name": "East China Sea Offshore Launch Area (Off Shanghai)",
+      "name_zh": "東海（上海東部海域）海上發射點",
+      "country": "CN",
+      "type": "sea_launch",
+      "status": "operational",
+      "lon": 123.7115,
+      "lat": 31.2030,
+      "typical_azimuths_deg": [150, 205],
+      "pads": [
+        "遠海機動發射船點位 (東方航天港號等)"
+      ],
+      "vehicles": [
+        "引力一號 (Gravity-1)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "依上海海事局「滬航警 561/26」實測點位（31°12.18'N, 123°42.69'E，射向 158°–194°）標定，位於上海以東約 170 公里；2026 年 7 月及 9 月已執行引力一號遙四／遙三遠海發射。"
+    },
+    {
+      "id": "yangjiang_offshore",
+      "name": "Yangjiang Hailing Island Offshore Launch Area & Planned Spaceport",
+      "name_zh": "廣東陽江海陵島近海發射點（兼規劃母港）",
+      "country": "CN",
+      "type": "sea_launch",
+      "status": "operational",
+      "lon": 111.9500,
+      "lat": 21.4500,
+      "typical_azimuths_deg": [140, 210],
+      "pads": [
+        "海陵島以南南海近海發射海域 (營運中)",
+        "廣東（陽江）航天發射母港 (籌建中)"
+      ],
+      "vehicles": [
+        "捷龍三號 (SD-3)",
+        "CZ-11H"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "查核修正：資訊圖標示整體「建設中」，實際上海陵島外海機動發射區已於 2024–2026 年常態執行海上發射任務（營運中）；岸基專用「廣東（陽江）航天發射母港」則處於動工籌建階段（2026 年 12 月）。"
+    },
+    {
+      "id": "korla",
+      "name": "Korla / Lop Nur Test Corridor",
+      "name_zh": "新疆庫爾勒／羅布泊西北測評空域",
+      "country": "CN",
+      "type": "test_range",
+      "status": "operational",
+      "lon": 86.1500,
+      "lat": 41.7300,
+      "typical_azimuths_deg": [0, 360],
+      "pads": [
+        "西北反導／彈道與高超音速試驗場群"
+      ],
+      "vehicles": [
+        "彈道飛彈／反導攔截彈／高超音速載具 (測試)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "西北內陸反導、高超音速與彈道試射綜合測評空域（ZWUQ / ZLHW FIR）。"
+    },
+    {
+      "id": "shanghai_rocket_star_city",
+      "name": "Shanghai Rocket Star City / Lincang Rd Sea-Launch Pier",
+      "name_zh": "上海「火箭星城」臨滄路海上發射碼頭",
+      "country": "CN",
+      "type": "sea_launch",
+      "status": "under_construction",
+      "lon": 121.4100,
+      "lat": 31.0050,
+      "typical_azimuths_deg": [140, 200],
+      "pads": [
+        "閔行臨滄路火箭出海專用碼頭 (2026 年 8 月動工)",
+        "莘莊工業區「火箭星城」研發總裝基地"
+      ],
+      "vehicles": [
+        "上海商業液體／可回收火箭 (規劃出海轉運)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "查核修正：建設中（不納入現有彈道推算）。「火箭星城」本體為莘莊工業區研發總裝基地（31.0822°N, 121.3806°E），專用火箭出海碼頭位於閔行黃浦江畔臨滄路，2026 年 8 月動工，尚未啟用；實際東海發射點見「東海（上海東部海域）海上發射點」。"
+    },
+    {
+      "id": "xiangshan",
+      "name": "Ningbo Xiangshan Commercial Space Base",
+      "name_zh": "浙江寧波象山商業航天基地",
+      "country": "CN",
+      "type": "spaceport",
+      "status": "under_construction",
+      "lon": 121.9200,
+      "lat": 29.3150,
+      "typical_azimuths_deg": [90, 185],
+      "pads": [
+        "象保合作區／新橋濱海一期產業基地與跨海通道 (建置中)",
+        "濱海／海島發射工位 (待中央審批)"
+      ],
+      "vehicles": [
+        "商業中大型液體火箭 (規劃)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "建設中（不納入現有彈道推算）。前稱「寧波國際商業航天發射中心」，2026 年重啟並推進一期產業基地與跨海通道招標（目標 2028 年 3 月），但軌道發射工位仍待中央核准，尚無發射紀錄。"
+    },
+    {
+      "id": "dandong_planned",
+      "name": "Dandong Commercial Sea-Launch Port (Proposed)",
+      "name_zh": "遼寧丹東商業航天海上發射港（規劃）",
+      "country": "CN",
+      "type": "sea_launch",
+      "status": "planned",
+      "lon": 124.1500,
+      "lat": 39.8200,
+      "typical_azimuths_deg": [160, 210],
+      "pads": [
+        "丹東港商業海上發射母港 (遼寧十五五規劃)"
+      ],
+      "vehicles": [
+        "商業運載火箭 (規劃構想)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "規劃評估中（不納入現有彈道推算）。座標採丹東港（CNDDZ）參考位置；2026 年中納入遼寧省「十五五」海洋經濟規劃，主打「瀋陽製造、丹東發射」，目前尚未動工。"
+    },
+    {
+      "id": "karamay_planned",
+      "name": "Karamay Commercial Space Launch Base (Under Consideration)",
+      "name_zh": "新疆克拉瑪依商業航天發射基地（評估中）",
+      "country": "CN",
+      "type": "spaceport",
+      "status": "planned",
+      "lon": 84.8600,
+      "lat": 45.5900,
+      "typical_azimuths_deg": [90, 180],
+      "pads": [
+        "早期地方倡議階段（尚無核准工位）"
+      ],
+      "vehicles": [
+        "商業運載火箭 (評估構想)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "規劃評估中（不納入現有彈道推算）。源自 2024 年 1 月新疆地方代表提案倡議，截至 2026 年底仍無國家級核准或實質工程進展。"
+    },
+    {
+      "id": "fangchenggang_planned",
+      "name": "Fangchenggang Commercial Launch & Recovery Site (Under Consideration)",
+      "name_zh": "廣西防城港商業航天發射回收場（評估中）",
+      "country": "CN",
+      "type": "spaceport",
+      "status": "planned",
+      "lon": 108.3547,
+      "lat": 21.6867,
+      "typical_azimuths_deg": [110, 190],
+      "pads": [
+        "北部灣濱海商業發射回收場 (可行性研究階段)"
+      ],
+      "vehicles": [
+        "商業可回收運載火箭 (研究評估)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "規劃評估中（不納入現有彈道推算）。2025 年 6 月防城港相關單位簽署可行性研究合作協議，目前仍屬前期評估階段。"
     },
     {
       "id": "tanegashima",
@@ -63,10 +352,18 @@
       "name_zh": "日本種子島宇宙中心",
       "country": "JP",
       "type": "spaceport",
+      "status": "operational",
       "lon": 130.9694,
       "lat": 30.3910,
       "typical_azimuths_deg": [70, 175],
-      "notes": "JAXA primary launch center for H3 rockets; easterly/southerly trajectories affect RJJJ / Philippine Sea."
+      "pads": [
+        "吉信射場 LA-Y1/Y2"
+      ],
+      "vehicles": [
+        "H3"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "JAXA 主力發射中心，東向與南向航道涵蓋福岡情報區（RJJJ）及菲律賓海。"
     },
     {
       "id": "uchinoura",
@@ -74,10 +371,20 @@
       "name_zh": "日本內之浦宇宙空間觀測所",
       "country": "JP",
       "type": "spaceport",
+      "status": "operational",
       "lon": 131.0791,
       "lat": 31.2519,
       "typical_azimuths_deg": [70, 185],
-      "notes": "JAXA solid-rocket (Epsilon/SS-520) launch facility affecting Fukuoka FIR and Western Pacific."
+      "pads": [
+        "KS 射場",
+        "M 射場"
+      ],
+      "vehicles": [
+        "Epsilon",
+        "SS-520"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "JAXA 固體運載火箭發射設施，航道影響福岡情報區與西太平洋。"
     },
     {
       "id": "naro",
@@ -85,10 +392,19 @@
       "name_zh": "韓國羅老宇宙中心",
       "country": "KR",
       "type": "spaceport",
+      "status": "operational",
       "lon": 127.5351,
       "lat": 34.4319,
       "typical_azimuths_deg": [155, 195],
-      "notes": "KARI Nuri launch site; southerly trajectories pass Jeju / East China Sea / Philippine Sea."
+      "pads": [
+        "LC-1",
+        "LC-2"
+      ],
+      "vehicles": [
+        "Nuri (KSLV-II)"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "KARI 羅老發射場，南向極軌航道常通過濟州島南方、東海及菲律賓海。"
     },
     {
       "id": "sohae",
@@ -96,21 +412,19 @@
       "name_zh": "西海衛星發射場 (東倉里)",
       "country": "KP",
       "type": "spaceport",
+      "status": "operational",
       "lon": 124.7053,
       "lat": 39.6601,
       "typical_azimuths_deg": [175, 200],
-      "notes": "Southerly launch corridor over Yellow Sea / East China Sea west of Okinawa."
-    },
-    {
-      "id": "korla",
-      "name": "Korla / Lop Nur Test Corridor",
-      "name_zh": "新疆庫爾勒/西北測評空域",
-      "country": "CN",
-      "type": "test_range",
-      "lon": 86.1500,
-      "lat": 41.7300,
-      "typical_azimuths_deg": [0, 360],
-      "notes": "Inland missile defense, hypersonic, and ballistic test complex (ZWUQ/ZLHW FIR)."
+      "pads": [
+        "主力固定發射台",
+        "沿海新建發射台"
+      ],
+      "vehicles": [
+        "千里馬一號 / 新型運載火箭"
+      ],
+      "verified_at": "2026-12-30",
+      "notes": "南向發射走廊涵蓋黃海及沖繩以西之東海海域。"
     }
   ]
 }

@@ -1286,6 +1286,30 @@ select:focus-visible {
   flex-shrink: 0;
 }
 
+.swatch-diamond-building {
+  background: #7c3aed;
+}
+
+.swatch-diamond-planned {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px dashed #64748b;
+}
+
+[data-theme="dark"] .swatch-diamond {
+  background: #14b8a6;
+  border-color: #0b1120;
+}
+
+[data-theme="dark"] .swatch-diamond-building {
+  background: #a78bfa;
+  border-color: #0b1120;
+}
+
+[data-theme="dark"] .swatch-diamond-planned {
+  background: rgba(15, 23, 42, 0.9);
+  border-color: #94a3b8;
+}
+
 .legend-sep {
   height: 1px;
   margin: 2px 0;
@@ -1423,9 +1447,29 @@ select:focus-visible {
   box-shadow: 0 1px 4px rgba(15, 23, 42, 0.35);
 }
 
+.spaceport-diamond.is-building {
+  background: #7c3aed;
+}
+
+.spaceport-diamond.is-planned {
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px dashed #64748b;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+}
+
 [data-theme="dark"] .spaceport-diamond {
   background: #14b8a6;
   border-color: #0b1120;
+}
+
+[data-theme="dark"] .spaceport-diamond.is-building {
+  background: #a78bfa;
+  border-color: #0b1120;
+}
+
+[data-theme="dark"] .spaceport-diamond.is-planned {
+  background: rgba(15, 23, 42, 0.9);
+  border-color: #94a3b8;
 }
 
 /* Event Launch Pulse Marker */
@@ -1471,12 +1515,22 @@ select:focus-visible {
 /* Popups */
 .site-popup {
   font-family: var(--font-sans);
-  min-width: 190px;
+  min-width: 210px;
+  max-width: min(300px, 78vw);
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.site-popup-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 5px;
 }
 
 .site-popup-badge {
   display: inline-block;
-  margin-bottom: 4px;
   padding: 1px 6px;
   border-radius: 4px;
   background: #ccfbf1;
@@ -1490,10 +1544,57 @@ select:focus-visible {
   color: var(--p1-fg);
 }
 
+.site-popup-status {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.site-popup-status-op {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.site-popup-status-building {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.site-popup-status-planned {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px dashed #94a3b8;
+}
+
+[data-theme="dark"] .site-popup-badge {
+  background: rgba(20, 184, 166, 0.2);
+  color: #5eead4;
+}
+
+[data-theme="dark"] .site-popup-status-op {
+  background: rgba(34, 197, 94, 0.2);
+  color: #86efac;
+}
+
+[data-theme="dark"] .site-popup-status-building {
+  background: rgba(139, 92, 246, 0.24);
+  color: #c4b5fd;
+}
+
+[data-theme="dark"] .site-popup-status-planned {
+  background: rgba(148, 163, 184, 0.16);
+  color: #cbd5e1;
+  border-color: #64748b;
+}
+
 .site-popup-title {
   font-size: 13px;
   font-weight: 700;
   color: var(--text-primary);
+  line-height: 1.35;
 }
 
 .site-popup-sub {
@@ -1509,7 +1610,55 @@ select:focus-visible {
   font-family: var(--font-mono);
   font-size: 10.5px;
   color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.site-popup-section {
+  border-top: 1px solid var(--border);
+  padding-top: 5px;
   margin-bottom: 5px;
+}
+
+.site-popup-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 3px;
+}
+
+.site-popup-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.site-popup-chip {
+  display: inline-block;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.site-popup-chip-rocket {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1e40af;
+}
+
+[data-theme="dark"] .site-popup-chip {
+  background: rgba(30, 41, 59, 0.92);
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .site-popup-chip-rocket {
+  background: rgba(30, 58, 138, 0.35);
+  border-color: #3b82f6;
+  color: #bfdbfe;
 }
 
 .site-popup-notes {
@@ -1518,6 +1667,14 @@ select:focus-visible {
   line-height: 1.45;
   border-top: 1px solid var(--border);
   padding-top: 5px;
+}
+
+.site-popup-verified {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--text-muted);
+  text-align: right;
 }
 
 /* Right Detail Drawer */
