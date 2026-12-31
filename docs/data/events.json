@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T06:06:55Z",
-  "event_count": 4,
+  "generated_at": "2026-12-31T16:21:40Z",
+  "event_count": 6,
   "events": [
     {
       "event_id": "EVT-20261227-EB76E8",
@@ -344,7 +344,7 @@
       }
     },
     {
-      "event_id": "EVT-20261229-39A90D",
+      "event_id": "EVT-20261229-7832AE",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
       "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
@@ -354,6 +354,8 @@
         "A4588/26",
         "A4597/26",
         "A4598/26",
+        "A4631/26",
+        "A4632/26",
         "A6711/26",
         "A6751/26",
         "A6752/26",
@@ -398,14 +400,30 @@
         "D3931/26",
         "D3942/26",
         "D3946/26",
+        "D3947/26",
+        "D3948/26",
+        "D3949/26",
+        "D3950/26",
+        "D3951/26",
         "D3952/26",
         "D3953/26",
         "D3954/26",
         "D3955/26",
         "D3956/26",
+        "D3957/26",
+        "D3958/26",
+        "D3959/26",
         "D3960/26",
         "D3961/26",
         "D3962/26",
+        "D3963/26",
+        "D3964/26",
+        "D3965/26",
+        "D3966/26",
+        "D3967/26",
+        "D3968/26",
+        "D3969/26",
+        "D3971/26",
         "E6040/26",
         "E6046/26",
         "E6047/26",
@@ -442,6 +460,7 @@
         "E6140/26",
         "E6141/26",
         "E6165/26",
+        "E6166/26",
         "E6167/26",
         "E6168/26",
         "E6169/26",
@@ -463,6 +482,8 @@
         "RCAA_A4588/26",
         "RCAA_A4597/26",
         "RCAA_A4598/26",
+        "RCAA_A4631/26",
+        "RCAA_A4632/26",
         "RJJJ_P6586/26",
         "RJJJ_P6588/26",
         "RKRR_D3902/26",
@@ -494,14 +515,30 @@
         "RKRR_D3931/26",
         "RKRR_D3942/26",
         "RKRR_D3946/26",
+        "RKRR_D3947/26",
+        "RKRR_D3948/26",
+        "RKRR_D3949/26",
+        "RKRR_D3950/26",
+        "RKRR_D3951/26",
         "RKRR_D3952/26",
         "RKRR_D3953/26",
         "RKRR_D3954/26",
         "RKRR_D3955/26",
         "RKRR_D3956/26",
+        "RKRR_D3957/26",
+        "RKRR_D3958/26",
+        "RKRR_D3959/26",
         "RKRR_D3960/26",
         "RKRR_D3961/26",
         "RKRR_D3962/26",
+        "RKRR_D3963/26",
+        "RKRR_D3964/26",
+        "RKRR_D3965/26",
+        "RKRR_D3966/26",
+        "RKRR_D3967/26",
+        "RKRR_D3968/26",
+        "RKRR_D3969/26",
+        "RKRR_D3971/26",
         "RKRR_E6040/26",
         "RKRR_E6046/26",
         "RKRR_E6047/26",
@@ -538,6 +575,7 @@
         "RKRR_E6140/26",
         "RKRR_E6141/26",
         "RKRR_E6165/26",
+        "RKRR_E6166/26",
         "RKRR_E6167/26",
         "RKRR_E6168/26",
         "RKRR_E6169/26",
@@ -568,7 +606,7 @@
         "ZWUQ_A6761/26",
         "ZWUQ_A6762/26"
       ],
-      "notam_count": 107,
+      "notam_count": 126,
       "airways_affected": [
         "A599",
         "B208",
@@ -602,8 +640,110 @@
       "inferred_azimuth_deg": null,
       "azimuth_spread_deg": null,
       "matched_launch": null,
-      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 107 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 126 筆 NOTAM。",
       "trajectory_line": null
+    },
+    {
+      "event_id": "EVT-20270206-448DAE",
+      "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
+      "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
+      "confidence": "low",
+      "window_start_utc": "2027-02-06T00:00:00Z",
+      "window_end_utc": "2027-03-07T09:00:00Z",
+      "notam_ids": [
+        "D3938/26",
+        "P6585/26"
+      ],
+      "feature_ids": [
+        "RJJJ_P6585/26",
+        "RKRR_D3938/26"
+      ],
+      "notam_count": 2,
+      "airways_affected": [],
+      "firs_affected": [
+        "RJJJ",
+        "RKRR"
+      ],
+      "candidate_launch_site": {
+        "id": "jiuquan",
+        "name": "Jiuquan Satellite Launch Center",
+        "name_zh": "酒泉衛星發射中心（含東風商業航天創新試驗區）",
+        "lon": 100.2983,
+        "lat": 40.9606,
+        "type": "spaceport"
+      },
+      "inferred_azimuth_deg": 95.1,
+      "azimuth_spread_deg": 1.1,
+      "matched_launch": null,
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：酒泉衛星發射中心（含東風商業航天創新試驗區））；涵蓋 2 筆 NOTAM。",
+      "trajectory_line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2983,
+            40.9606
+          ],
+          [
+            127.49343,
+            35.89056
+          ],
+          [
+            133.25,
+            33.3
+          ]
+        ]
+      }
+    },
+    {
+      "event_id": "EVT-20270309-1CBD96",
+      "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
+      "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
+      "confidence": "low",
+      "window_start_utc": "2027-03-09T00:00:00Z",
+      "window_end_utc": "2027-03-31T05:00:00Z",
+      "notam_ids": [
+        "A4599/26",
+        "D3939/26"
+      ],
+      "feature_ids": [
+        "RCAA_A4599/26",
+        "RKRR_D3939/26"
+      ],
+      "notam_count": 2,
+      "airways_affected": [],
+      "firs_affected": [
+        "RCAA",
+        "RKRR"
+      ],
+      "candidate_launch_site": {
+        "id": "korla",
+        "name": "Korla / Lop Nur Test Corridor",
+        "name_zh": "新疆庫爾勒／羅布泊西北測評空域",
+        "lon": 86.15,
+        "lat": 41.73,
+        "type": "test_range"
+      },
+      "inferred_azimuth_deg": 99.6,
+      "azimuth_spread_deg": 26.1,
+      "matched_launch": null,
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：新疆庫爾勒／羅布泊西北測評空域）；涵蓋 2 筆 NOTAM。",
+      "trajectory_line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            86.15,
+            41.73
+          ],
+          [
+            127.49343,
+            35.89056
+          ],
+          [
+            120.33572,
+            22.99343
+          ]
+        ]
+      }
     }
   ]
 }
