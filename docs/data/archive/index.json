@@ -1,7 +1,13 @@
 {
-  "updated_at": "2027-01-01T01:21:56Z",
+  "updated_at": "2027-01-01T12:44:50Z",
   "retention_months": 12,
   "months": [
+    {
+      "month": "2027-01",
+      "file": "2027-01.geojson",
+      "count": 1,
+      "updated_at": "2027-01-01T12:44:50Z"
+    },
     {
       "month": "2026-12",
       "file": "2026-12.geojson",

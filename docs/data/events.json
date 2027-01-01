@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:21:40Z",
+  "generated_at": "2027-01-01T12:44:48Z",
   "event_count": 6,
   "events": [
     {
@@ -344,7 +344,7 @@
       }
     },
     {
-      "event_id": "EVT-20261229-7832AE",
+      "event_id": "EVT-20261229-2E2595",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
       "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
@@ -475,6 +475,13 @@
         "E6178/26",
         "E6179/26",
         "E6180/26",
+        "P0003/27",
+        "P0004/27",
+        "P0007/27",
+        "P0008/27",
+        "P0012/27",
+        "P0013/27",
+        "P0014/27",
         "P6586/26",
         "P6588/26"
       ],
@@ -484,6 +491,13 @@
         "RCAA_A4598/26",
         "RCAA_A4631/26",
         "RCAA_A4632/26",
+        "RJJJ_P0003/27",
+        "RJJJ_P0004/27",
+        "RJJJ_P0007/27",
+        "RJJJ_P0008/27",
+        "RJJJ_P0012/27",
+        "RJJJ_P0013/27",
+        "RJJJ_P0014/27",
         "RJJJ_P6586/26",
         "RJJJ_P6588/26",
         "RKRR_D3902/26",
@@ -606,7 +620,7 @@
         "ZWUQ_A6761/26",
         "ZWUQ_A6762/26"
       ],
-      "notam_count": 126,
+      "notam_count": 133,
       "airways_affected": [
         "A599",
         "B208",
@@ -640,7 +654,7 @@
       "inferred_azimuth_deg": null,
       "azimuth_spread_deg": null,
       "matched_launch": null,
-      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 126 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 133 筆 NOTAM。",
       "trajectory_line": null
     },
     {
