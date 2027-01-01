@@ -1,22 +1,22 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-31T16:21:41Z",
-  "last_checked_at": "2026-12-31T16:21:41Z",
+  "generated_at": "2027-01-01T01:21:56Z",
+  "last_checked_at": "2027-01-01T01:21:56Z",
   "min_score_threshold": 6,
   "expire_grace_hours": 0,
-  "total_count": 114,
-  "mapped_count": 114,
+  "total_count": 112,
+  "mapped_count": 112,
   "unmapped_count": 0,
-  "airway_closure_count": 7,
+  "airway_closure_count": 5,
   "event_cluster_count": 3,
   "counts_by_threat_level": {
     "P1": 0,
-    "P2": 16,
+    "P2": 14,
     "P3": 98,
     "P4": 0
   },
   "counts_by_category": {
-    "AIRWAY_CLOSURE": 7,
+    "AIRWAY_CLOSURE": 5,
     "KINMEN_CALIBRATION": 1,
     "MILITARY_EXERCISE": 8,
     "RESTRICTED_AIRSPACE": 98
@@ -63,8 +63,8 @@
     {
       "month": "2026-12",
       "file": "2026-12.geojson",
-      "count": 49,
-      "updated_at": "2026-12-31T06:06:56Z"
+      "count": 51,
+      "updated_at": "2027-01-01T01:21:56Z"
     }
   ]
 }

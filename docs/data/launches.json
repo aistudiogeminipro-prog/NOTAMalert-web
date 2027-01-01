@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:21:41Z",
+  "updated_at": "2027-01-01T01:21:56Z",
   "source": "Launch Library 2 (TheSpaceDevs)",
   "launches": [
     {
@@ -18,7 +18,7 @@
       "lat": 21.13333,
       "lon": 112.68333,
       "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8b46d360-6b3b-423f-9036-d5568e485624/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/8b46d360-6b3b-423f-9036-d5568e485624/?format=json"
     },
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -36,7 +36,7 @@
       "lat": 40.96912,
       "lon": 100.34333,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/e2523821-9760-4cb4-ad1f-7ce2e30419bd/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
     },
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -234,7 +234,7 @@
       "lat": 30.40094,
       "lon": 130.97564,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
     },
     {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
@@ -252,7 +252,7 @@
       "lat": 19.59755,
       "lon": 110.93648,
       "orbit": "LEO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
     },
     {
       "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -270,7 +270,7 @@
       "lat": 33.54422,
       "lon": 135.8895,
       "orbit": "SSO",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/"
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json"
     },
     {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
