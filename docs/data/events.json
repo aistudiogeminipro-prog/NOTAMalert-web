@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:44:48Z",
+  "generated_at": "2027-01-01T22:16:36Z",
   "event_count": 6,
   "events": [
     {
@@ -61,7 +61,7 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
         "distance_to_inferred_site_km": 455.4
       },
       "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07」；受影響航路：G470, W112, W187, W191, W192；涵蓋 5 筆 NOTAM。",
@@ -344,7 +344,7 @@
       }
     },
     {
-      "event_id": "EVT-20261229-2E2595",
+      "event_id": "EVT-20261229-5D8B1C",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
       "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
@@ -482,6 +482,12 @@
         "P0012/27",
         "P0013/27",
         "P0014/27",
+        "P0015/27",
+        "P0016/27",
+        "P0017/27",
+        "P0018/27",
+        "P0019/27",
+        "P0022/27",
         "P6586/26",
         "P6588/26"
       ],
@@ -498,6 +504,12 @@
         "RJJJ_P0012/27",
         "RJJJ_P0013/27",
         "RJJJ_P0014/27",
+        "RJJJ_P0015/27",
+        "RJJJ_P0016/27",
+        "RJJJ_P0017/27",
+        "RJJJ_P0018/27",
+        "RJJJ_P0019/27",
+        "RJJJ_P0022/27",
         "RJJJ_P6586/26",
         "RJJJ_P6588/26",
         "RKRR_D3902/26",
@@ -620,7 +632,7 @@
         "ZWUQ_A6761/26",
         "ZWUQ_A6762/26"
       ],
-      "notam_count": 133,
+      "notam_count": 139,
       "airways_affected": [
         "A599",
         "B208",
@@ -654,7 +666,7 @@
       "inferred_azimuth_deg": null,
       "azimuth_spread_deg": null,
       "matched_launch": null,
-      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 133 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 139 筆 NOTAM。",
       "trajectory_line": null
     },
     {
