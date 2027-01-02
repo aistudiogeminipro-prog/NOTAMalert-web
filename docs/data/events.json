@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:59:54Z",
+  "generated_at": "2027-01-02T15:17:11Z",
   "event_count": 6,
   "events": [
     {
@@ -96,43 +96,27 @@
       }
     },
     {
-      "event_id": "EVT-20261226-96B8C8",
+      "event_id": "EVT-20261226-7D601D",
       "inferred_type": "SUSPECTED_SPACE_LAUNCH",
       "inferred_type_label": "🛰️ 疑似火箭/衛星發射活動",
       "confidence": "medium",
-      "window_start_utc": "2026-12-26T06:20:00Z",
+      "window_start_utc": "2026-12-26T15:20:00Z",
       "window_end_utc": "2026-12-26T16:15:00Z",
       "notam_ids": [
-        "A6713/26",
         "A6714/26",
-        "A6715/26",
-        "A6716/26",
         "A6717/26",
-        "A6721/26",
-        "A6722/26",
-        "A6723/26",
-        "A6724/26",
-        "A6725/26"
+        "A6722/26"
       ],
       "feature_ids": [
-        "ZLHW_A6713/26",
         "ZLHW_A6714/26",
-        "ZLHW_A6715/26",
-        "ZLHW_A6716/26",
         "ZLHW_A6717/26",
-        "ZWUQ_A6721/26",
-        "ZWUQ_A6722/26",
-        "ZWUQ_A6723/26",
-        "ZWUQ_A6724/26",
-        "ZWUQ_A6725/26"
+        "ZWUQ_A6722/26"
       ],
-      "notam_count": 10,
+      "notam_count": 3,
       "airways_affected": [
         "B215",
         "B330",
-        "G470",
         "L888",
-        "V116",
         "V162",
         "V67",
         "W112",
@@ -141,8 +125,6 @@
         "W192",
         "W195",
         "W199",
-        "W218",
-        "W220",
         "W272",
         "W619",
         "Y1"
@@ -152,31 +134,23 @@
         "ZWUQ"
       ],
       "candidate_launch_site": {
-        "id": "naro",
-        "name": "Naro Space Center",
-        "name_zh": "韓國羅老宇宙中心",
-        "lon": 127.5351,
-        "lat": 34.4319,
+        "id": "taiyuan",
+        "name": "Taiyuan Satellite Launch Center",
+        "name_zh": "太原衛星發射中心",
+        "lon": 111.608,
+        "lat": 38.8491,
         "type": "spaceport"
       },
-      "inferred_azimuth_deg": 291.9,
-      "azimuth_spread_deg": 8.0,
+      "inferred_azimuth_deg": 276.6,
+      "azimuth_spread_deg": 1.2,
       "matched_launch": null,
-      "summary_zh": "多筆通告呈軸向收斂，推測關聯自「韓國羅老宇宙中心」之航太發射；受影響航路：B215, B330, G470, L888, V116, V162, V67, W112, W187, W191, W192, W195, W199, W218, W220, W272, W619, Y1；涵蓋 10 筆 NOTAM。",
+      "summary_zh": "多筆通告呈軸向收斂，推測關聯自「太原衛星發射中心」之航太發射；受影響航路：B215, B330, L888, V162, V67, W112, W187, W191, W192, W195, W199, W272, W619, Y1；涵蓋 3 筆 NOTAM。",
       "trajectory_line": {
         "type": "LineString",
         "coordinates": [
           [
-            127.5351,
-            34.4319
-          ],
-          [
-            107.39586,
-            39.12272
-          ],
-          [
-            100.34741,
-            39.29852
+            111.608,
+            38.8491
           ],
           [
             100.34741,
@@ -185,26 +159,6 @@
           [
             96.38784,
             39.35657
-          ],
-          [
-            96.38784,
-            39.35657
-          ],
-          [
-            92.18418,
-            41.85186
-          ],
-          [
-            91.3817,
-            42.42322
-          ],
-          [
-            86.13333,
-            41.61667
-          ],
-          [
-            86.27329,
-            38.18589
           ],
           [
             86.27329,
