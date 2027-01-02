@@ -2,28 +2,164 @@
   "type": "FeatureCollection",
   "schema_version": "1.1.0",
   "metadata": {
-    "generated_at": "2027-01-01T12:44:50Z",
+    "generated_at": "2027-01-02T05:59:56Z",
     "min_score_threshold": 6,
     "expire_grace_hours": 0,
-    "total_count": 1,
-    "mapped_count": 1,
+    "total_count": 3,
+    "mapped_count": 3,
     "unmapped_count": 0,
-    "airway_closure_count": 0,
-    "event_cluster_count": 1,
+    "airway_closure_count": 1,
+    "event_cluster_count": 2,
     "counts_by_threat_level": {
       "P1": 0,
-      "P2": 1,
-      "P3": 0,
+      "P2": 2,
+      "P3": 1,
       "P4": 0
     },
     "counts_by_category": {
-      "MILITARY_EXERCISE": 1
+      "AIRWAY_CLOSURE": 1,
+      "MILITARY_EXERCISE": 1,
+      "RESTRICTED_AIRSPACE": 1
     },
     "active_firs": [
+      "RKRR",
       "ZSHA"
     ]
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "RKRR_E6141/26",
+      "bbox": [
+        127.4,
+        35.23333,
+        128.43056,
+        35.66111
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.48056,
+              35.63611
+            ],
+            [
+              127.4,
+              35.23333
+            ],
+            [
+              128.39722,
+              35.25417
+            ],
+            [
+              128.43056,
+              35.62917
+            ],
+            [
+              128.40278,
+              35.66111
+            ],
+            [
+              127.48056,
+              35.63611
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "RKRR_E6141/26",
+        "notam_id": "E6141/26",
+        "location": "RKRR",
+        "region_name": "韓國仁川飛航情報區 (黃海/朝鮮海峽)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "RKRR/QRTCA/IV/BO/W/200/430/3526N12755E029",
+        "q_code": "QRTCA",
+        "eval_category": "AIRWAY_CLOSURE",
+        "eval_category_label": "🛫 航路關閉/空域走廊封控",
+        "eval_score": 8,
+        "threat_level": "P2",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-30T06:56:00Z",
+        "start_time_utc": "2027-01-02T03:30:00Z",
+        "end_time_utc": "2027-01-02T04:00:00Z",
+        "issue_time_tw": "2026/12/30 14:56 (UTC+8)",
+        "start_time_tw": "2027/01/02 11:30 (UTC+8)",
+        "end_time_tw": "2027/01/02 12:00 (UTC+8)",
+        "duration_days": 0.02,
+        "duration_hours": 0.5,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "FL200",
+        "upper_limit": "FL430",
+        "altitude_ft": {
+          "lower": 20000,
+          "upper": 43000
+        },
+        "has_geometry": true,
+        "geometry_source": "e_polygon",
+        "centroid": [
+          127.92818,
+          35.44459
+        ],
+        "spatial_metrics": {
+          "area_km2": 3970.55,
+          "length_km": null,
+          "bearing_deg": 268.8
+        },
+        "airway_names": [
+          "V547"
+        ],
+        "airway_closures": [
+          {
+            "airway": "V547",
+            "from_fix": "KWA",
+            "to_fix": "TGU",
+            "waypoints": [
+              "KWA",
+              "IGDOK",
+              "TGU"
+            ],
+            "waypoint_coords": [
+              {
+                "ident": "KWA",
+                "lon": 126.81222,
+                "lat": 35.12617
+              },
+              {
+                "ident": "IGDOK",
+                "lon": 127.81833,
+                "lat": 35.51778
+              },
+              {
+                "ident": "TGU",
+                "lon": 128.59083,
+                "lat": 35.81
+              }
+            ],
+            "resolved": true,
+            "resolution_method": "navdata_airway_full",
+            "length_km": 178.12
+          }
+        ],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-5D8B1C",
+        "description": "TEMPO RESTRICTED AREA ACT AS FLW: AREA BOUNDED BY THE FOLLOWING353810N1272850E-353940N1282410E-353745N1282550E-351515N1282350E-351400N1272400E-353810N1272850E TO THE BEGINNING  RMK: 1. EXC SKED CIV ACFT INBOUND TO/OUTBOUND FM RKJY AND RKPS      2. EXCLUDING THE AREA THAT OVERLAP WITH ATS RTE V547/Y657",
+        "intel_summary": "韓國仁川飛航情報區將於 2027 年 1 月 2 日上午進行臨時限航區與航路管制，影響高度介於飛行高度 20,000 至 43,000 英尺之間，並豁免特定起降民航機與特定重疊航路，整體威脅評分達 8 分的高級別空域管制。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n韓國仁川飛航情報區將於 2027 年 1 月 2 日上午進行臨時限航區與航路管制，影響高度介於飛行高度 20,000 至 43,000 英尺之間，並豁免特定起降民航機與特定重疊航路，整體威脅評分達 8 分的高級別空域管制。\n\n• 👤 *【人 (發布/執行主體)】*：韓國仁川飛航情報區（RKRR）主管當局與相關軍事/航空管制單位。\n• 📌 *【事 (通告本質與細節)】*：實施臨時限航區（TEMPO RESTRICTED AREA）管制，影響 V547 航路（KWA至TGU段），但排除排定起降 RKJY（麗水機場）與 RKPS（泗川機場）之民用航空器，以及與 ATS 航路 V547/Y657 重疊之區域。\n• ⏰ *【時 (生效時程)】*：台灣時間 2027 年 1 月 2 日 11:30 至 12:00（UTC 01/02 03:30 至 04:00）。\n• 📍 *【地 (地理空域與要衝)】*：位於韓國仁川飛航情報區之南韓領空及鄰近空域，涵蓋多點連線之多邊形區域（353810N1272850E 至 351400N1272400E 等座標點），垂直高度限制為下限 FL200（約 20,000 英尺 / 6,000 公尺）至上限 FL430（約 43,000 英尺 / 13,100 公尺）。\n• 🛡️ *【物/防務與航務影響研判】*：此高空禁航與限航區設定涵蓋中高空域，顯示朝鮮半島南部可能進行高空軍事演訓、武器測試或航太活動，高空過境航班需預先規劃繞道，民航機導航與雷達監控應特別注意該時段之空域動態。",
+        "raw_text": "E6141/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/200/430/3526N12755E029\nA)RKRR B)2701020330 C)2701020400\nE)TEMPO RESTRICTED AREA ACT AS FLW:\nAREA BOUNDED BY THE FOLLOWING\n353810N1272850E-353940N1282410E-353745N1282550E-351515N1282350E-35140\n0N1272400E-353810N1272850E TO THE BEGINNING\n\nRMK: 1. EXC SKED CIV ACFT INBOUND TO/OUTBOUND FM RKJY AND RKPS\n     2. EXCLUDING THE AREA THAT OVERLAP WITH ATS RTE V547/Y657\nF)FL200 G)FL430",
+        "exported_at": "2026-12-30T16:00:19Z",
+        "telegram_sent": true,
+        "archived_at": "2027-01-02T05:59:54Z",
+        "archived_reason": "expired"
+      }
+    },
     {
       "type": "Feature",
       "id": "ZSHA_A6711/26",
@@ -357,6 +493,102 @@
         "exported_at": "2026-12-25T10:46:12Z",
         "telegram_sent": true,
         "archived_at": "2027-01-01T12:44:48Z",
+        "archived_reason": "expired"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RKRR_E6140/26",
+      "bbox": [
+        127.30361,
+        34.14639,
+        128.375,
+        35.0
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.30389,
+              35.0
+            ],
+            [
+              127.30361,
+              34.14639
+            ],
+            [
+              128.35833,
+              34.825
+            ],
+            [
+              128.375,
+              35.0
+            ],
+            [
+              127.30389,
+              35.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_id": "RKRR_E6140/26",
+        "notam_id": "E6140/26",
+        "location": "RKRR",
+        "region_name": "韓國仁川飛航情報區 (黃海/朝鮮海峽)",
+        "status_code": "NOTAMN",
+        "status_label": "新公告",
+        "replaces_id": null,
+        "q_line": "RKRR/QRTCA/IV/BO/W/200/430/3434N12750E038",
+        "q_code": "QRTCA",
+        "eval_category": "RESTRICTED_AIRSPACE",
+        "eval_category_label": "🛡️ 第一島鏈空域管制/禁限航區",
+        "eval_score": 6,
+        "threat_level": "P3",
+        "eval_source": "heuristic",
+        "is_taiwan_risk": false,
+        "is_kinmen": false,
+        "is_long_duration": false,
+        "issue_time_utc": "2026-12-30T06:55:00Z",
+        "start_time_utc": "2027-01-02T03:30:00Z",
+        "end_time_utc": "2027-01-02T04:00:00Z",
+        "issue_time_tw": "2026/12/30 14:55 (UTC+8)",
+        "start_time_tw": "2027/01/02 11:30 (UTC+8)",
+        "end_time_tw": "2027/01/02 12:00 (UTC+8)",
+        "duration_days": 0.02,
+        "duration_hours": 0.5,
+        "is_perm": false,
+        "is_est": false,
+        "schedule": "",
+        "lower_limit": "FL200",
+        "upper_limit": "FL430",
+        "altitude_ft": {
+          "lower": 20000,
+          "upper": 43000
+        },
+        "has_geometry": true,
+        "geometry_source": "e_polygon",
+        "centroid": [
+          127.71683,
+          34.70617
+        ],
+        "spatial_metrics": {
+          "area_km2": 5548.67,
+          "length_km": null,
+          "bearing_deg": 89.7
+        },
+        "airway_names": [],
+        "airway_closures": [],
+        "correlatable": true,
+        "event_cluster_id": "EVT-20261229-5D8B1C",
+        "description": "TEMPO RESTRICTED AREA ACT AS FLWAREA BOUNDED BY THE FOLLOWING350000N1271814E-350000N1282230E-344930N1282130E-340847N1271813E-350000N1271814E  RMK: EXC SKED CIV ACFT INBOUND TO/OUTBOUND FM RKJY AND RKPS",
+        "intel_summary": "🟡 中度空域管制通告：「韓國仁川飛航情報區 (黃海/朝鮮海峽) (RKRR)」發布臨時限航區、導航設備校飛或特定空域作業管制，請依通告時段與高度限制維持常規情搜監控。",
+        "intel_brief": "⚡ *【極速研判速覽】*\n🟡 中度空域管制通告：「韓國仁川飛航情報區 (黃海/朝鮮海峽) (RKRR)」發布臨時限航區、導航設備校飛或特定空域作業管制，請依通告時段與高度限制維持常規情搜監控。\n\n• 👤 *【人 (發布轄區)】*：RKRR — 韓國仁川飛航情報區 (黃海/朝鮮海峽)\n• 📌 *【事 (通告完整內容)】*：TEMPO RESTRICTED AREA ACT AS FLWAREA BOUNDED BY THE FOLLOWING350000N1271814E-350000N1282230E-344930N1282130E-340847N1271813E-350000N1271814E  RMK: EXC SKED CIV ACFT INBOUND TO/OUTBOUND FM RKJY AND RKPS\n• ⏰ *【時 (生效時程)】*：2027/01/02 03:30(UTC) 至 2027/01/02 04:00(UTC)\n   （台灣時間：2027/01/02 11:30 (UTC+8) 至 2027/01/02 12:00 (UTC+8)）\n• 📍 *【地 (空域高度)】*：韓國仁川飛航情報區 (黃海/朝鮮海峽)｜下限 FL200 ～ 上限 FL430\n• 🛡️ *【物/防務與航務研判】*：系統歸類為 `RESTRICTED_AIRSPACE`，情報威脅評分 `6/10`。",
+        "raw_text": "E6140/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/200/430/3434N12750E038\nA)RKRR B)2701020330 C)2701020400\nE)TEMPO RESTRICTED AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n350000N1271814E-350000N1282230E-344930N1282130E-340847N1271813E-\n350000N1271814E\n\nRMK: EXC SKED CIV ACFT INBOUND TO/OUTBOUND FM RKJY AND RKPS\nF)FL200 G)FL430",
+        "exported_at": "2026-12-30T16:00:42Z",
+        "telegram_sent": true,
+        "archived_at": "2027-01-02T05:59:54Z",
         "archived_reason": "expired"
       }
     }

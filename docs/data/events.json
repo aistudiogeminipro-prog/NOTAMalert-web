@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:16:36Z",
+  "generated_at": "2027-01-02T05:59:54Z",
   "event_count": 6,
   "events": [
     {
@@ -61,7 +61,7 @@
         "lat": 36.63133,
         "lon": 121.19836,
         "orbit": "LEO",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
         "distance_to_inferred_site_km": 455.4
       },
       "summary_zh": "時間與空域吻合公開任務「Smart Dragon 3 | Geely Constellation Group 07」；受影響航路：G470, W112, W187, W191, W192；涵蓋 5 筆 NOTAM。",
@@ -96,11 +96,11 @@
       }
     },
     {
-      "event_id": "EVT-20261226-E67ECF",
+      "event_id": "EVT-20261226-96B8C8",
       "inferred_type": "SUSPECTED_SPACE_LAUNCH",
       "inferred_type_label": "🛰️ 疑似火箭/衛星發射活動",
       "confidence": "medium",
-      "window_start_utc": "2026-12-26T04:20:00Z",
+      "window_start_utc": "2026-12-26T06:20:00Z",
       "window_end_utc": "2026-12-26T16:15:00Z",
       "notam_ids": [
         "A6713/26",
@@ -108,7 +108,6 @@
         "A6715/26",
         "A6716/26",
         "A6717/26",
-        "A6720/26",
         "A6721/26",
         "A6722/26",
         "A6723/26",
@@ -121,14 +120,13 @@
         "ZLHW_A6715/26",
         "ZLHW_A6716/26",
         "ZLHW_A6717/26",
-        "ZWUQ_A6720/26",
         "ZWUQ_A6721/26",
         "ZWUQ_A6722/26",
         "ZWUQ_A6723/26",
         "ZWUQ_A6724/26",
         "ZWUQ_A6725/26"
       ],
-      "notam_count": 11,
+      "notam_count": 10,
       "airways_affected": [
         "B215",
         "B330",
@@ -161,10 +159,10 @@
         "lat": 34.4319,
         "type": "spaceport"
       },
-      "inferred_azimuth_deg": 291.8,
+      "inferred_azimuth_deg": 291.9,
       "azimuth_spread_deg": 8.0,
       "matched_launch": null,
-      "summary_zh": "多筆通告呈軸向收斂，推測關聯自「韓國羅老宇宙中心」之航太發射；受影響航路：B215, B330, G470, L888, V116, V162, V67, W112, W187, W191, W192, W195, W199, W218, W220, W272, W619, Y1；涵蓋 11 筆 NOTAM。",
+      "summary_zh": "多筆通告呈軸向收斂，推測關聯自「韓國羅老宇宙中心」之航太發射；受影響航路：B215, B330, G470, L888, V116, V162, V67, W112, W187, W191, W192, W195, W199, W218, W220, W272, W619, Y1；涵蓋 10 筆 NOTAM。",
       "trajectory_line": {
         "type": "LineString",
         "coordinates": [
@@ -199,10 +197,6 @@
           [
             91.3817,
             42.42322
-          ],
-          [
-            88.59777,
-            39.41712
           ],
           [
             86.13333,
@@ -344,7 +338,7 @@
       }
     },
     {
-      "event_id": "EVT-20261229-5D8B1C",
+      "event_id": "EVT-20261229-BDA658",
       "inferred_type": "SUSPECTED_MISSILE_OR_MILITARY_TEST",
       "inferred_type_label": "🎯 疑似飛彈試射/聯合軍事演訓",
       "confidence": "medium",
@@ -477,8 +471,13 @@
         "E6180/26",
         "P0003/27",
         "P0004/27",
+        "P0005/27",
+        "P0006/27",
         "P0007/27",
         "P0008/27",
+        "P0009/27",
+        "P0010/27",
+        "P0011/27",
         "P0012/27",
         "P0013/27",
         "P0014/27",
@@ -487,6 +486,8 @@
         "P0017/27",
         "P0018/27",
         "P0019/27",
+        "P0020/27",
+        "P0021/27",
         "P0022/27",
         "P6586/26",
         "P6588/26"
@@ -499,8 +500,13 @@
         "RCAA_A4632/26",
         "RJJJ_P0003/27",
         "RJJJ_P0004/27",
+        "RJJJ_P0005/27",
+        "RJJJ_P0006/27",
         "RJJJ_P0007/27",
         "RJJJ_P0008/27",
+        "RJJJ_P0009/27",
+        "RJJJ_P0010/27",
+        "RJJJ_P0011/27",
         "RJJJ_P0012/27",
         "RJJJ_P0013/27",
         "RJJJ_P0014/27",
@@ -509,6 +515,8 @@
         "RJJJ_P0017/27",
         "RJJJ_P0018/27",
         "RJJJ_P0019/27",
+        "RJJJ_P0020/27",
+        "RJJJ_P0021/27",
         "RJJJ_P0022/27",
         "RJJJ_P6586/26",
         "RJJJ_P6588/26",
@@ -632,7 +640,7 @@
         "ZWUQ_A6761/26",
         "ZWUQ_A6762/26"
       ],
-      "notam_count": 139,
+      "notam_count": 146,
       "airways_affected": [
         "A599",
         "B208",
@@ -666,7 +674,7 @@
       "inferred_azimuth_deg": null,
       "azimuth_spread_deg": null,
       "matched_launch": null,
-      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 139 筆 NOTAM。",
+      "summary_zh": "偵測到軍事/試射管制與航路關閉時空重疊（參考座標：未定發射場）；受影響航路：A599, B208, G343, G581, G586, G588, R339, V147, V547, W169, W186, W191, W192, W28, W32, W64, W69；涵蓋 146 筆 NOTAM。",
       "trajectory_line": null
     },
     {
